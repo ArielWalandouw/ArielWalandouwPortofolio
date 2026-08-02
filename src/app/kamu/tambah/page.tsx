@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useState } from "react";
-import { DAFTAR_BIDANG } from "@/lib/kamu/types";
+import { DAFTAR_BIDANG } from "@/lib/kamus/types";
 import { NavbarPublic } from "../components";
 
 export default function TambahPage() {
