@@ -23,24 +23,21 @@ export function Contact() {
           label="Contact"
           title={
             <>
-              Let&apos;s build something <span className="text-gradient">great</span>
+              Get in <span className="text-gradient">touch</span>
             </>
           }
-          description="Have a project in mind, or just want to say hi? My inbox is always open."
+          description="Want to talk about a project or a job? Reach out."
           center
         />
 
         <div className="glass relative mx-auto max-w-4xl overflow-hidden rounded-3xl p-8 md:p-12">
-          <div
-            className="animate-drift absolute -right-20 -top-20 h-72 w-72 rounded-full bg-primary/20 blur-3xl"
-          />
-          <div className="relative grid gap-10 md:grid-cols-2">
+        <div className="relative grid gap-10 md:grid-cols-2">
             <div>
               <h3 className="font-heading text-2xl font-bold text-white">
-                Get in touch
+                Contact details
               </h3>
               <p className="mt-3 text-base leading-relaxed text-muted">
-                I&apos;m currently open to new opportunities and collaborations in AI, data science, and web development.
+                I&apos;m open to new opportunities in software development and data science.
               </p>
 
               <div className="mt-7 space-y-3">

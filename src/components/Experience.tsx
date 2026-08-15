@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { Briefcase, Calendar } from "lucide-react";
 import { experience } from "@/data/content";
 import { Container, SectionHeading } from "@/components/ui";
@@ -13,10 +14,10 @@ export function Experience() {
           label="Experience"
           title={
             <>
-              My professional <span className="text-gradient">journey</span>
+              My <span className="text-gradient">experience</span>
             </>
           }
-          description="A timeline of the roles, projects, and teams I have contributed to along the way."
+          description="The roles and projects I have worked on."
         />
 
         <div className="relative mx-auto max-w-3xl">
@@ -54,12 +55,43 @@ export function Experience() {
                         {exp.type}
                       </span>
                     </div>
-                    <h3 className="font-heading text-xl font-bold text-white">
-                      {exp.role}
-                    </h3>
-                    <p className="text-sm font-medium text-secondary">
-                      {exp.company}
-                    </p>
+                    {exp.logo && exp.logoLayout === "block" ? (
+                      <div
+                        className={`flex items-center gap-2.5 ${
+                          i % 2 === 0 ? "md:justify-end" : ""
+                        }`}
+                      >
+                        {exp.logoSide !== "right" && <Logo exp={exp} />}
+                        <div className="min-w-0">
+                          <h3 className="whitespace-nowrap font-heading text-xl font-bold text-white">
+                            {exp.role}
+                          </h3>
+                          <p className="text-sm font-medium text-secondary">
+                            {exp.company}
+                          </p>
+                        </div>
+                        {exp.logoSide === "right" && <Logo exp={exp} />}
+                      </div>
+                    ) : (
+                      <>
+                        <h3
+                          className={`font-heading text-xl font-bold text-white ${
+                            exp.logo ? "flex items-center gap-2.5" : ""
+                          } ${exp.logo && i % 2 === 0 ? "md:justify-end" : ""}`}
+                        >
+                          {exp.logo && exp.logoSide !== "right" && (
+                            <Logo exp={exp} />
+                          )}
+                          <span>{exp.role}</span>
+                          {exp.logo && exp.logoSide === "right" && (
+                            <Logo exp={exp} />
+                          )}
+                        </h3>
+                        <p className="text-sm font-medium text-secondary">
+                          {exp.company}
+                        </p>
+                      </>
+                    )}
                     <ul
                       className={`mt-4 list-inside space-y-2 text-sm leading-relaxed text-muted ${
                         i % 2 === 0 ? "md:list-none md:pr-0" : "list-disc"
@@ -91,5 +123,29 @@ export function Experience() {
         </div>
       </Container>
     </section>
+  );
+}
+
+function Logo({ exp }: { exp: (typeof experience)[number] }) {
+  const block = exp.logoLayout === "block";
+  const size = block
+    ? "h-11 md:h-12"
+    : exp.logoSide === "right"
+      ? "h-12 md:h-14"
+      : "h-11 md:h-15";
+  const negMargin =
+    exp.logoSide !== "right"
+      ? block
+        ? "-ml-2"
+        : "-ml-1 translate-x-1 md:-ml-4 md:translate-x-2"
+      : "";
+  return (
+    <Image
+      src={exp.logo!}
+      alt={`${exp.company} logo`}
+      width={exp.logoWidth ?? 64}
+      height={exp.logoHeight ?? 64}
+      className={`w-auto shrink-0 object-contain ${size} ${negMargin}`}
+    />
   );
 }

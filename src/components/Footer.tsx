@@ -1,4 +1,3 @@
-import { Heart } from "lucide-react";
 import { GithubIcon, LinkedinIcon, MailIcon } from "@/components/SocialIcons";
 import { navItems, profile, socials } from "@/data/content";
 
@@ -46,9 +45,7 @@ export function Footer() {
         </div>
 
         <p className="flex items-center gap-1.5 text-center text-sm text-muted">
-          © {year} {profile.name}. Crafted with
-          <Heart className="h-4 w-4 fill-primary text-primary" />
-          and a lot of coffee.
+          © {year} {profile.name}.
         </p>
       </div>
     </footer>

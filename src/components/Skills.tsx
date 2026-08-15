@@ -44,10 +44,10 @@ export function Skills() {
           label="Skills"
           title={
             <>
-              My technical <span className="text-gradient">toolkit</span>
+              My <span className="text-gradient">skills</span>
             </>
           }
-          description="A versatile set of skills across artificial intelligence, web development, and engineering practices."
+          description="What I work with day to day."
         />
 
         <StaggerGroup className="grid gap-6 md:grid-cols-2">

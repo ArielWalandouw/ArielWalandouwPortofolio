@@ -7,7 +7,6 @@ export const navItems: NavItem[] = [
   { label: "Home", href: "#home" },
   { label: "About", href: "#about" },
   { label: "Experience", href: "#experience" },
-  { label: "Projects", href: "#projects" },
   { label: "Skills", href: "#skills" },
   { label: "Certifications", href: "#certifications" },
   { label: "Achievements", href: "#achievements" },
@@ -16,42 +15,20 @@ export const navItems: NavItem[] = [
 
 export const profile = {
   name: "Ariel Walandouw",
-  roles: ["AI Engineer", "Full Stack Developer", "Data Scientist"],
+  roles: ["Full Stack Developer", "Data Scientist"],
   tagline:
-    "I'm a graduate of Information Technology focused on Artificial Intelligence, Machine Learning, Data Science, and Full Stack Web Development. I have experience building AI-powered applications, performing data analysis, and developing modern digital solutions.",
-  photo: "/profile.jpg",
+    "I'm an Information Technology graduate who works on web development and data science, building practical applications and analysing data.",
+  photo: "/photo/FotoProfilBiru.jpeg",
   location: "Manado, Indonesia",
   available: true,
 };
 
-export const heroBadges = [
-  "AI Enthusiast",
-  "Machine Learning",
-  "Laravel Developer",
-  "Python Developer",
-  "Data Analytics",
-  "Problem Solver",
-];
-
-export const heroFloatingTech = [
-  "Python",
-  "Laravel",
-  "Machine Learning",
-  "OpenAI",
-  "TensorFlow",
-  "Pandas",
-  "Scikit Learn",
-  "MySQL",
-  "GitHub",
-  "Docker",
-];
-
-export const cvUrl = "/cv.pdf";
+export const cvUrl = "/CV/Ariel%20Walandouw%20-CV%20(3).pdf";
 
 export const socials = {
-  github: "https://github.com/arielwalandouw",
-  linkedin: "https://www.linkedin.com/in/ariel-walandouw",
-  email: "ariel.walandouw@gmail.com",
+  github: "https://github.com/ArielWalandouw",
+  linkedin: "https://www.linkedin.com/in/ariel-zalverino-walandouw-597691274",
+  email: "arielwalandouw24@gmail.com",
   twitter: "https://twitter.com/arielwalandouw",
 };
 
@@ -65,12 +42,11 @@ export const stats: Stat[] = [
   { value: 4, suffix: "+", label: "Years Learning" },
   { value: 15, suffix: "+", label: "Projects Completed" },
   { value: 10, suffix: "+", label: "Technologies" },
-  { value: 100, suffix: "%", label: "Passion" },
 ];
 
 export const aboutParagraphs = [
-  "I am a Bachelor of Informatics Engineering graduate from Sam Ratulangi University with Cum Laude honors. Over the years I have developed a deep passion for building intelligent systems that solve real-world challenges.",
-  "Combining strong fundamentals in computer science with hands-on product building, I love turning complex problems into clean, scalable, and elegant digital products.",
+  "I am a Bachelor of Informatics Engineering graduate from Sam Ratulangi University with Cum Laude honors.",
+  "I work on web development and data science, building applications and tools that are actually used.",
 ];
 
 export const aboutSkills = [
@@ -89,135 +65,79 @@ export type Experience = {
   type: string;
   description: string[];
   stack: string[];
+  logo?: string;
+  logoSide?: "left" | "right";
+  logoWidth?: number;
+  logoHeight?: number;
+  logoLayout?: "title" | "block";
 };
 
 export const experience: Experience[] = [
   {
-    role: "AI Full Stack Developer",
-    company: "Freelance / Personal Projects",
-    period: "2023 — Present",
-    type: "Full-time",
-    description: [
-      "Designed and shipped AI-powered full stack applications combining machine learning backends with modern frontends.",
-      "Built RESTful APIs, prepared datasets, and fine-tuned models for classification and recommendation use cases.",
-      "Integrated third-party AI services (OpenAI) to power conversational and generative features.",
-    ],
-    stack: ["Python", "React", "Node.js", "PostgreSQL", "OpenAI"],
-  },
-  {
-    role: "Machine Learning Intern",
-    company: "Tech Startup",
-    period: "2022 — 2023",
+    role: "Data and Information Processor",
+    company: "Balai Bahasa Provinsi Sulawesi Utara",
+    period: "Dec 2025 — Jun 2026",
     type: "Internship",
+    logo: "/photo/Pengalaman/Balai.png",
+    logoSide: "left",
+    logoWidth: 447,
+    logoHeight: 447,
     description: [
-      "Built and evaluated machine learning models for churn prediction and customer segmentation.",
-      "Performed data cleaning, feature engineering, and exploratory data analysis with Pandas.",
-      "Collaborated with engineering to deploy models as REST APIs in production.",
+      "Contributed to the development of Kamus Melayu Manado, a web-based digital dictionary designed to preserve the Malay Manado language and local cultural terms of North Sulawesi.",
+      "Responsible for building the user and admin interfaces with search functionality, category filtering, and a data submission system.",
+      "Implemented structured data validation and role-based access control to maintain data accuracy and system security — ensuring the regional heritage language remains accessible and preserved digitally.",
     ],
-    stack: ["Python", "Scikit Learn", "Pandas", "Docker", "FastAPI"],
+    stack: ["Laravel", "MySQL", "Tailwind CSS"],
   },
   {
-    role: "Backend Developer (Capstone)",
-    company: "University Capstone",
-    period: "2021 — 2022",
+    role: "Data Analyst Intern",
+    company: "Kementerian Kesehatan RI",
+    period: "Mar 2024 — May 2024",
+    type: "Internship",
+    logo: "/photo/Pengalaman/Kemenkes.png",
+    logoSide: "right",
+    logoWidth: 259,
+    logoHeight: 194,
+    description: [
+      "Assisted the team in developing data visualizations to support data-driven decision-making.",
+      "Actively participated in project discussions and team meetings, providing analytical input based on data findings.",
+      "Performed data validation and cleaning processes to ensure the quality and accuracy of data used in public health analysis.",
+    ],
+    stack: ["Python", "Pandas", "Excel", "Tableau"],
+  },
+  {
+    role: "Assistant Lecture",
+    company: "Universitas Sam Ratulangi",
+    period: "Aug 2023 — Dec 2023",
     type: "Academic",
+    logo: "/photo/Pengalaman/Unsrat-transparent.png",
+    logoSide: "left",
+    logoWidth: 479,
+    logoHeight: 417,
+    logoLayout: "block",
     description: [
-      "Developed the backend architecture for a thesis project in academic information management.",
-      "Built secure authentication, RESTful APIs, and administrative dashboards.",
-      "Wrote comprehensive documentation and unit tests for core modules.",
+      "Assisted lecturers in practical sessions, prepared learning materials, and facilitated student discussions.",
+      "Evaluated assignments and provided constructive feedback to support students' academic development.",
+      "Bridged communication between students and lecturers during lectures and consultation sessions.",
     ],
-    stack: ["Laravel", "MySQL", "PHP", "REST API", "Git"],
-  },
-];
-
-export type Project = {
-  title: string;
-  category: string;
-  description: string;
-  stack: string[];
-  image: string;
-  demoUrl?: string;
-  githubUrl?: string;
-  accent: string;
-};
-
-export const projects: Project[] = [
-  {
-    title: "AI-Powered Product Recommendation",
-    category: "Machine Learning",
-    description:
-      "A recommendation engine analysing user behaviour to offer personalised product suggestions with an interactive dashboard.",
-    stack: ["Python", "Scikit-learn", "React", "FastAPI"],
-    image: "/projects/recommendation.png",
-    demoUrl: "#",
-    githubUrl: "#",
-    accent: "#3b82f6",
+    stack: [],
   },
   {
-    title: "Chatbot Assistant",
-    category: "Artificial Intelligence",
-    description:
-      "Conversational assistant built on large language models, wired with retrieval over a custom knowledge base.",
-    stack: ["OpenAI", "Node.js", "Next.js", "Pinecone"],
-    image: "/projects/chatbot.png",
-    demoUrl: "#",
-    githubUrl: "#",
-    accent: "#0ea5e9",
-  },
-  {
-    title: "Data Analytics Dashboard",
-    category: "Data Science",
-    description:
-      "Real-time analytics dashboard visualising KPIs, trends, and anomalies from large event datasets.",
-    stack: ["Python", "Pandas", "PostgreSQL", "Chart.js"],
-    image: "/projects/dashboard.png",
-    demoUrl: "#",
-    githubUrl: "#",
-    accent: "#22d3ee",
-  },
-  {
-    title: "E-Commerce Backend",
-    category: "Full Stack",
-    description:
-      "Scalable e-commerce platform with product management, payments, authentication, and role-based access.",
-    stack: ["Laravel", "MySQL", "Vue.js", "REST API"],
-    image: "/projects/ecommerce.png",
-    demoUrl: "#",
-    githubUrl: "#",
-    accent: "#2563eb",
-  },
-  {
-    title: "Image Classification",
-    category: "Deep Learning",
-    description:
-      "Convolutional neural network that classifies and classifies images across dozens of categories with a simple web interface.",
-    stack: ["TensorFlow", "Keras", "Flask", "Python"],
-    image: "/projects/image-classification.png",
-    demoUrl: "#",
-    githubUrl: "#",
-    accent: "#4f46e5",
-  },
-  {
-    title: "Portfolio Platform",
-    category: "Web Development",
-    description:
-      "Modern, animated developer portfolio with glassmorphism design, smooth transitions, and content that is easy to manage.",
-    stack: ["Next.js", "TypeScript", "Tailwind", "Framer Motion"],
-    image: "/projects/portfolio.png",
-    demoUrl: "#",
-    githubUrl: "#",
-    accent: "#38bdf8",
-  },
-  {
-    title: "Kamus Melayu-Manado",
-    category: "Full Stack",
-    description:
-      "A bilingual dictionary for the Manado/Melayu-Manado language with word search, user word submissions, authentication, and an admin dashboard to manage users and dictionary entries.",
-    stack: ["Laravel", "PHP", "MySQL", "Blade", "Tailwind"],
-    image: "/projects/kamus.png",
-    demoUrl: "/kamu",
-    githubUrl: "https://github.com/ArielWalandouw/Kamus-Melayu_manado",
-    accent: "#14b8a6",
+    role: "Full Stack Developer",
+    company: "Unsrat IT Community",
+    period: "Aug 2023 — Dec 2023",
+    type: "Volunteer",
+    logo: "/photo/Pengalaman/Unity-crop.png",
+    logoSide: "right",
+    logoWidth: 180,
+    logoHeight: 156,
+    logoLayout: "block",
+    description: [
+      "Developed and maintained a high-performance web platform using the Laravel framework, focusing on a seamless user experience and solid backend architecture.",
+      "Successfully integrated internal games into the web ecosystem, handling cross-platform compatibility and real-time data synchronization.",
+      "Designed and implemented RESTful APIs connecting the web interface to game engines, optimizing performance and reducing latency.",
+    ],
+    stack: ["Laravel", "Blade", "Tailwind CSS", "MySQL"],
   },
 ];
 
@@ -303,40 +223,95 @@ export type Certification = {
 
 export const certifications: Certification[] = [
   {
-    title: "Machine Learning Specialization",
-    issuer: "Coursera — DeepLearning.AI",
-    year: "2023",
+    title: "Belajar Dasar Visualisasi Data",
+    issuer: "Dicoding",
+    year: "2024",
     icon: "brain",
+    credential: "/photo/Serti/Dicoding%201.pdf",
   },
   {
-    title: "TensorFlow Developer Certificate",
-    issuer: "Google",
-    year: "2023",
-    icon: "tensor",
-  },
-  {
-    title: "Data Science with Python",
-    issuer: "DataCamp",
-    year: "2022",
+    title: "Memulai Pemrograman dengan Python",
+    issuer: "Dicoding",
+    year: "2024",
     icon: "chart",
+    credential: "/photo/Serti/Dicoding%202.pdf",
   },
   {
-    title: "Full Stack Web Development",
-    issuer: "Udemy",
-    year: "2021",
+    title: "Belajar Machine Learning untuk Pemula",
+    issuer: "Dicoding",
+    year: "2024",
     icon: "web",
+    credential: "/photo/Serti/Dicoding%203.pdf",
   },
   {
-    title: "Cloud Developer (Associate)",
-    issuer: "AWS Academy",
-    year: "2022",
+    title: "Cloud Practitioner Essentials",
+    issuer: "Dicoding",
+    year: "2024",
     icon: "cloud",
+    credential: "/photo/Serti/Dicoding%204.pdf",
   },
   {
-    title: "Laravel Backend Development",
-    issuer: "PHP Community",
-    year: "2022",
+    title: "Belajar Membuat Aplikasi Back-End untuk Pemula",
+    issuer: "Dicoding",
+    year: "2024",
     icon: "code",
+    credential: "/photo/Serti/Dicoding%205.pdf",
+  },
+  {
+    title: "Belajar Dasar Pemrograman Web",
+    issuer: "Dicoding",
+    year: "2024",
+    icon: "brain",
+    credential: "/photo/Serti/Dicoding%206.pdf",
+  },
+  {
+    title: "Belajar Membuat Front-End Web untuk Pemula",
+    issuer: "Dicoding",
+    year: "2024",
+    icon: "chart",
+    credential: "/photo/Serti/Dicoding%207.pdf",
+  },
+  {
+    title: "Belajar Membuat Aplikasi Web dengan React",
+    issuer: "Dicoding",
+    year: "2024",
+    icon: "web",
+    credential: "/photo/Serti/Dicoding%208.pdf",
+  },
+  {
+    title: "Memulai Pemrograman dengan Python",
+    issuer: "Dicoding",
+    year: "2024",
+    icon: "code",
+    credential: "/photo/Serti/Dicoding%209.pdf",
+  },
+  {
+    title: "Microsoft Azure Data Fundamentals",
+    issuer: "Microsoft",
+    year: "2024",
+    icon: "cloud",
+    credential: "/photo/Serti/microsoft.pdf",
+  },
+  {
+    title: "Software Engineering",
+    issuer: "RevoU",
+    year: "2024",
+    icon: "code",
+    credential: "/photo/Serti/RevoU.pdf",
+  },
+  {
+    title: "Junior Web Developer",
+    issuer: "BNSP",
+    year: "2024",
+    icon: "web",
+    credential: "/photo/Serti/WebDevjpg.jpg",
+  },
+  {
+    title: "Operator Komputer Madya",
+    issuer: "BNSP",
+    year: "2024",
+    icon: "brain",
+    credential: "/photo/Serti/OKM.jpg",
   },
 ];
 
@@ -345,43 +320,63 @@ export type Achievement = {
   description: string;
   year: string;
   icon: string;
+  photos?: string[];
 };
 
 export const achievements: Achievement[] = [
   {
     title: "Cum Laude Graduate",
     description: "Graduated with honours from Sam Ratulangi University.",
-    year: "2023",
+    year: "2025",
     icon: "award",
+    photos: [
+      "/photo/Achivment/cumlaude-1.jpg",
+      "/photo/Achivment/cumlaude-2.jpg",
+      "/photo/Achivment/cumlaude-3.jpg",
+      "/photo/Achivment/cumlaude-4.jpg",
+      "/photo/Achivment/cumlaude-5.jpg",
+      "/photo/Achivment/cumlaude-6.jpg",
+      "/photo/Achivment/cumlaude-7.jpg",
+      "/photo/Achivment/cumlaude-8.jpg",
+      "/photo/Achivment/cumlaude-9.jpg",
+      "/photo/Achivment/cumlaude-10.jpg",
+      "/photo/Achivment/cumlaude-11.jpg",
+    ],
   },
   {
-    title: "AI Hackathon Finalist",
-    description: "Reached the final round in a regional AI innovation competition.",
-    year: "2022",
+    title: "Waraney Minahasa 2024",
+    description: "Named Waraney Minahasa 2024 in the regional Minahasa event.",
+    year: "2024",
     icon: "trophy",
+    photos: [
+      "/photo/Achivment2/waraney-1.jpg",
+      "/photo/Achivment2/waraney-2.jpg",
+      "/photo/Achivment2/waraney-3.jpg",
+      "/photo/Achivment2/waraney-4.jpg",
+      "/photo/Achivment2/waraney-5.jpg",
+      "/photo/Achivment2/waraney-6.jpg",
+      "/photo/Achivment2/waraney-7.jpg",
+      "/photo/Achivment2/waraney-8.jpg",
+      "/photo/Achivment2/waraney-9.jpg",
+    ],
   },
   {
-    title: "Top-rated Contributor",
-    description: "Open-source contributions recognised by the developer community.",
-    year: "2022",
-    icon: "star",
-  },
-  {
-    title: "Best Capstone Project",
-    description: "Awarded best final project for the university capstone.",
-    year: "2022",
-    icon: "medal",
-  },
-  {
-    title: "Data Science Bootcamp",
-    description: "Completed an intensive data science bootcamp program.",
-    year: "2021",
-    icon: "target",
-  },
-  {
-    title: "Speaker / Mentee Mentor",
-    description: "Guided junior developers in web and AI fundamentals.",
-    year: "2021",
-    icon: "users",
+    title: "Nyong Sulawesi Utara 2025",
+    description: "Held the Nyong Sulawesi Utara 2025 title.",
+    year: "2025",
+    icon: "trophy",
+    photos: [
+      "/photo/Achivment3/nyong-1.jpg",
+      "/photo/Achivment3/nyong-2.jpg",
+      "/photo/Achivment3/nyong-3.jpg",
+      "/photo/Achivment3/nyong-4.jpg",
+      "/photo/Achivment3/nyong-5.jpg",
+      "/photo/Achivment3/nyong-6.jpg",
+      "/photo/Achivment3/nyong-7.jpg",
+      "/photo/Achivment3/nyong-8.jpg",
+      "/photo/Achivment3/nyong-9.jpg",
+      "/photo/Achivment3/nyong-10.jpg",
+      "/photo/Achivment3/nyong-11.jpg",
+    ],
   },
 ];

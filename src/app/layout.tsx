@@ -15,21 +15,20 @@ const sora = Sora({
 });
 
 export const metadata: Metadata = {
-  title: "Ariel Walandouw | AI & Full-Stack Developer",
+  title: "Ariel Walandouw | Full Stack Developer & Data Scientist",
   description:
-    "Personal portfolio of Ariel Walandouw — AI Engineer, Full-Stack Developer and Data Scientist specializing in Machine Learning, Artificial Intelligence and modern web development.",
+    "Personal portfolio of Ariel Walandouw — Full Stack Developer and Data Scientist working on web applications and data science projects.",
   keywords: [
     "Ariel Walandouw",
-    "AI Engineer",
     "Full Stack Developer",
     "Data Scientist",
-    "Machine Learning",
     "Web Development",
+    "Data Science",
   ],
   openGraph: {
-    title: "Ariel Walandouw | AI & Full-Stack Developer",
+    title: "Ariel Walandouw | Full Stack Developer & Data Scientist",
     description:
-      "Portfolio of Ariel Walandouw — building AI-powered applications and modern digital solutions.",
+      "Portfolio of Ariel Walandouw — building web applications and data-driven tools.",
     type: "website",
   },
 };

@@ -14,10 +14,10 @@ export function About() {
           label="About Me"
           title={
             <>
-              Turning ideas into <span className="text-gradient">intelligent products</span>
+              About <span className="text-gradient">me</span>
             </>
           }
-          description="A focused journey through computer science, machine learning, and full stack engineering."
+          description="My background in computer science and software development."
         />
 
         <div className="grid gap-10 lg:grid-cols-5">
