@@ -1,0 +1,38 @@
+[
+ {
+  "nama": "Rentan",
+  "jumlah": 89,
+  "meanIndeks": 46.3,
+  "profil": {
+   "tb": 35.0,
+   "penyakit": 95.0,
+   "lingkungan": 26.5,
+   "sdmk": 28.4
+  },
+  "rekomendasi": "Prioritaskan perbaikan skrining tb, sanitasi & lingkungan, tenaga kesehatan. Perkuat program intervensi berbasis data di 23 provinsi."
+ },
+ {
+  "nama": "Menengah",
+  "jumlah": 327,
+  "meanIndeks": 48.7,
+  "profil": {
+   "tb": 36.6,
+   "penyakit": 100.0,
+   "lingkungan": 43.7,
+   "sdmk": 14.6
+  },
+  "rekomendasi": "Prioritaskan perbaikan skrining tb, sanitasi & lingkungan, tenaga kesehatan. Perkuat program intervensi berbasis data di 33 provinsi."
+ },
+ {
+  "nama": "Sehat",
+  "jumlah": 98,
+  "meanIndeks": 52.1,
+  "profil": {
+   "tb": 38.9,
+   "penyakit": 99.2,
+   "lingkungan": 45.7,
+   "sdmk": 24.6
+  },
+  "rekomendasi": "Prioritaskan perbaikan skrining tb, sanitasi & lingkungan, tenaga kesehatan. Perkuat program intervensi berbasis data di 32 provinsi."
+ }
+]

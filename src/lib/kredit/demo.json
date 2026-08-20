@@ -1,0 +1,130 @@
+{
+ "baseRate": 6.68,
+ "thresholdRendah": 0.05,
+ "thresholdTinggi": 0.1,
+ "intercept": -0.53462,
+ "calA": 0.642021,
+ "calB": -2.491848,
+ "features": [
+  {
+   "key": "RevolvingUtilizationOfUnsecuredLines",
+   "label": "Utilisasi Limit (Revolving)",
+   "unit": "% dari limit",
+   "min": 0.0,
+   "max": 1,
+   "step": 0.05,
+   "default": 0.15,
+   "mean": 0.318486,
+   "scale": 0.349173,
+   "coef": 0.850564
+  },
+  {
+   "key": "age",
+   "label": "Usia",
+   "unit": "tahun",
+   "min": 18,
+   "max": 110,
+   "step": 1,
+   "default": 52.0,
+   "mean": 52.287992,
+   "scale": 14.770773,
+   "coef": -0.261185
+  },
+  {
+   "key": "NumberOfTime30-59DaysPastDueNotWorse",
+   "label": "Telat 30–59 Hari (2 th)",
+   "unit": "kali",
+   "min": 0,
+   "max": 30,
+   "step": 1,
+   "default": 0.0,
+   "mean": 0.420075,
+   "scale": 4.18212,
+   "coef": 1.428546
+  },
+  {
+   "key": "DebtRatio",
+   "label": "Rasio Hutang / Pendapatan",
+   "unit": "kali",
+   "min": 0,
+   "max": 2,
+   "step": 0.05,
+   "default": 0.37,
+   "mean": 352.271245,
+   "scale": 2093.700785,
+   "coef": -0.152853
+  },
+  {
+   "key": "MonthlyIncome",
+   "label": "Pendapatan Bulanan",
+   "unit": "USD",
+   "min": 500,
+   "max": 25000,
+   "step": 500,
+   "default": 5400.0,
+   "mean": 6135.238292,
+   "scale": 3835.167765,
+   "coef": -0.164993
+  },
+  {
+   "key": "NumberOfOpenCreditLinesAndLoans",
+   "label": "Kredit / Limit Aktif",
+   "unit": "buah",
+   "min": 0,
+   "max": 40,
+   "step": 1,
+   "default": 8.0,
+   "mean": 8.465692,
+   "scale": 5.161672,
+   "coef": 0.147042
+  },
+  {
+   "key": "NumberOfTimes90DaysLate",
+   "label": "Telat ≥90 Hari (2 th)",
+   "unit": "kali",
+   "min": 0,
+   "max": 30,
+   "step": 1,
+   "default": 0.0,
+   "mean": 0.264942,
+   "scale": 4.158224,
+   "coef": 1.180492
+  },
+  {
+   "key": "NumberRealEstateLoansOrLines",
+   "label": "Kredit Properti (KPR)",
+   "unit": "buah",
+   "min": 0,
+   "max": 15,
+   "step": 1,
+   "default": 1.0,
+   "mean": 1.018167,
+   "scale": 1.13305,
+   "coef": 0.147055
+  },
+  {
+   "key": "NumberOfTime60-89DaysPastDueNotWorse",
+   "label": "Telat 60–89 Hari (2 th)",
+   "unit": "kali",
+   "min": 0,
+   "max": 30,
+   "step": 1,
+   "default": 0.0,
+   "mean": 0.239858,
+   "scale": 4.144552,
+   "coef": -0.606096
+  },
+  {
+   "key": "NumberOfDependents",
+   "label": "Jumlah Tanggungan",
+   "unit": "orang",
+   "min": 0,
+   "max": 10,
+   "step": 1,
+   "default": 0.0,
+   "mean": 0.737592,
+   "scale": 1.107294,
+   "coef": 0.059244
+  }
+ ]
+}

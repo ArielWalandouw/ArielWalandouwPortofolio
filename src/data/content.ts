@@ -7,10 +7,10 @@ export const navItems: NavItem[] = [
   { label: "Home", href: "#home" },
   { label: "About", href: "#about" },
   { label: "Experience", href: "#experience" },
+  { label: "Projects", href: "#projects" },
   { label: "Skills", href: "#skills" },
   { label: "Certifications", href: "#certifications" },
   { label: "Achievements", href: "#achievements" },
-  { label: "Contact", href: "#contact" },
 ];
 
 export const profile = {
@@ -138,6 +138,84 @@ export const experience: Experience[] = [
       "Designed and implemented RESTful APIs connecting the web interface to game engines, optimizing performance and reducing latency.",
     ],
     stack: ["Laravel", "Blade", "Tailwind CSS", "MySQL"],
+  },
+];
+
+export type Project = {
+  title: string;
+  category: string;
+  description: string;
+  stack: string[];
+  demoUrl?: string;
+  githubUrl?: string;
+  accent: string;
+};
+
+export const projects: Project[] = [
+  {
+    title: "Kamus Melayu-Manado",
+    category: "Full Stack",
+    description:
+      "A bilingual dictionary for the Manado/Melayu-Manado language with word search, category filtering, user word submissions, authentication, and an admin dashboard to manage users and dictionary entries.",
+    stack: ["Laravel", "PHP", "MySQL", "Blade", "Tailwind"],
+    demoUrl: "/kamu",
+    githubUrl: "https://github.com/ArielWalandouw/Kamus-Melayu_manado",
+    accent: "#14b8a6",
+  },
+  {
+    title: "Dashboard Profil Kesehatan Indonesia",
+    category: "Data Analyst",
+    description:
+      "Analisis & klasterisasi profil kesehatan 514 kabupaten/kota Indonesia 2023 dari data Kemenkes RI — indeks kesehatan gabungan (TB, malaria, sanitasi, tenaga kesehatan) dan segmentasi risiko dengan KMeans.",
+    stack: ["Python", "Pandas", "Scikit-learn", "Next.js", "Chart.js"],
+    demoUrl: "/kesehatan",
+    githubUrl: "https://github.com/ArielWalandouw",
+    accent: "#0ea5e9",
+  },
+  {
+    title: "Deteksi Risiko Kredit Macet pada Nasabah",
+    category: "Machine Learning",
+    description:
+      "Credit scoring berbasis data 150.000 nasabah (Kaggle Give Me Some Credit) — prediksi probabilitas default dengan Logistic Regression, Random Forest, dan Gradient Boosting (ROC-AUC 0,87) plus demo interaktif dengan penjelasan faktor risiko.",
+    stack: ["Python", "Pandas", "Scikit-learn", "Next.js", "Chart.js"],
+    demoUrl: "/kredit",
+    accent: "#0d9488",
+  },
+  {
+    title: "Klasifikasi Resiko Stunting",
+    category: "Machine Learning",
+    description:
+      "Skripsi — prediksi status gizi balita (TB/U) menggunakan 5 model ensemble learning pada 120.999 data balita: Random Forest, Gradient Boosting, AdaBoost, Bagging, dan Stacking (akurasi terbaik 99,92%). Demo interaktif berbasis z-score WHO/Permenkes.",
+    stack: ["Python", "Scikit-learn", "Pandas", "Streamlit", "Next.js"],
+    demoUrl: "/stunting",
+    accent: "#10b981",
+  },
+  {
+    title: "Dashboard Profil Kesehatan Sulawesi Utara",
+    category: "Data Analyst",
+    description:
+      "Analisis profil kesehatan 15 kabupaten/kota Sulawesi Utara 2023 dari data Kemenkes RI — indeks kesehatan gabungan (TB, malaria, sanitasi, tenaga kesehatan) dengan query SQL MySQL dan dashboard interaktif ala Power BI.",
+    stack: ["MySQL", "SQL", "Python", "Pandas", "Power BI", "Next.js"],
+    demoUrl: "/sulut",
+    accent: "#0ea5e9",
+  },
+  {
+    title: "Data Warehouse Retail BI",
+    category: "Data Analyst",
+    description:
+      "Data warehouse ritel dengan skema bintang (fact_sales + 4 dimensi) — ETL data transaksi ke MySQL, query SQL analitik, dan dashboard business intelligence: tren revenue, kategori, region, segmen pelanggan, dan top produk.",
+    stack: ["MySQL", "SQL", "Python", "Power BI", "Next.js", "Chart.js"],
+    demoUrl: "/retail",
+    accent: "#2563eb",
+  },
+  {
+    title: "Credit Risk Analytics BI",
+    category: "Data Analyst",
+    description:
+      "Analisis BI risiko kredit 150.000 nasabah (Kaggle Give Me Some Credit) — pipeline ETL CSV → MySQL, query SQL analitik, dan dashboard default rate per segmen umur, pendapatan, utilisasi, serta riwayat keterlambatan.",
+    stack: ["MySQL", "SQL", "Python", "Pandas", "Power BI", "Next.js"],
+    demoUrl: "/kredit-bi",
+    accent: "#7c3aed",
   },
 ];
 
@@ -277,13 +355,6 @@ export const certifications: Certification[] = [
     year: "2024",
     icon: "web",
     credential: "/photo/Serti/Dicoding%208.pdf",
-  },
-  {
-    title: "Memulai Pemrograman dengan Python",
-    issuer: "Dicoding",
-    year: "2024",
-    icon: "code",
-    credential: "/photo/Serti/Dicoding%209.pdf",
   },
   {
     title: "Microsoft Azure Data Fundamentals",

@@ -1,0 +1,47 @@
+{
+ "tahun": "2023",
+ "sumber": "Profil Kesehatan Kabupaten/Kota 2023 — Kementerian Kesehatan RI",
+ "jumlahKab": 514,
+ "jumlahProv": 38,
+ "medianIndeks": 49.1,
+ "indeksTerendah": {
+  "kabupaten": "Mimika",
+  "provinsi": "Papua Tengah",
+  "indeks": 19.6
+ },
+ "indeksTertinggi": {
+  "kabupaten": "Kota Banda Aceh",
+  "provinsi": "Aceh",
+  "indeks": 65.3
+ },
+ "medianDokter": 42.0,
+ "medianCnrTb": 219.6,
+ "silhouette": 0.305,
+ "kKlaster": 3,
+ "fitur": [
+  "cnrTb",
+  "tcTb",
+  "tbAnak",
+  "apiMalaria",
+  "sanitasi",
+  "stbm",
+  "airMinum",
+  "tfu",
+  "dokter",
+  "perawat",
+  "bidan"
+ ],
+ "direksi": {
+  "cnrTb": "lebih rendah lebih baik",
+  "tcTb": "lebih tinggi lebih baik",
+  "tbAnak": "lebih tinggi lebih baik",
+  "apiMalaria": "lebih rendah lebih baik",
+  "sanitasi": "lebih tinggi lebih baik",
+  "stbm": "lebih tinggi lebih baik",
+  "airMinum": "lebih tinggi lebih baik",
+  "tfu": "lebih tinggi lebih baik",
+  "dokter": "lebih tinggi lebih baik",
+  "perawat": "lebih tinggi lebih baik",
+  "bidan": "lebih tinggi lebih baik"
+ }
+}

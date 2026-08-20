@@ -1,0 +1,490 @@
+[
+ {
+  "bulan": 0,
+  "total": 1999,
+  "stunting": 497,
+  "pctStunting": 24.86,
+  "meanTinggiLaki": 51.09,
+  "meanTinggiPerempuan": 49.99
+ },
+ {
+  "bulan": 1,
+  "total": 2000,
+  "stunting": 597,
+  "pctStunting": 29.85,
+  "meanTinggiLaki": 55.31,
+  "meanTinggiPerempuan": 56.29
+ },
+ {
+  "bulan": 2,
+  "total": 2000,
+  "stunting": 548,
+  "pctStunting": 27.4,
+  "meanTinggiLaki": 60.22,
+  "meanTinggiPerempuan": 60.34
+ },
+ {
+  "bulan": 3,
+  "total": 2000,
+  "stunting": 636,
+  "pctStunting": 31.8,
+  "meanTinggiLaki": 61.78,
+  "meanTinggiPerempuan": 60.97
+ },
+ {
+  "bulan": 4,
+  "total": 2000,
+  "stunting": 699,
+  "pctStunting": 34.95,
+  "meanTinggiLaki": 64.49,
+  "meanTinggiPerempuan": 62.06
+ },
+ {
+  "bulan": 5,
+  "total": 2000,
+  "stunting": 665,
+  "pctStunting": 33.25,
+  "meanTinggiLaki": 65.27,
+  "meanTinggiPerempuan": 65.09
+ },
+ {
+  "bulan": 6,
+  "total": 2000,
+  "stunting": 600,
+  "pctStunting": 30.0,
+  "meanTinggiLaki": 67.49,
+  "meanTinggiPerempuan": 67.81
+ },
+ {
+  "bulan": 7,
+  "total": 2000,
+  "stunting": 682,
+  "pctStunting": 34.1,
+  "meanTinggiLaki": 68.49,
+  "meanTinggiPerempuan": 67.08
+ },
+ {
+  "bulan": 8,
+  "total": 2000,
+  "stunting": 707,
+  "pctStunting": 35.35,
+  "meanTinggiLaki": 69.8,
+  "meanTinggiPerempuan": 68.87
+ },
+ {
+  "bulan": 9,
+  "total": 1000,
+  "stunting": 284,
+  "pctStunting": 28.4,
+  "meanTinggiLaki": null,
+  "meanTinggiPerempuan": 71.33
+ },
+ {
+  "bulan": 10,
+  "total": 2000,
+  "stunting": 675,
+  "pctStunting": 33.75,
+  "meanTinggiLaki": 72.66,
+  "meanTinggiPerempuan": 71.34
+ },
+ {
+  "bulan": 11,
+  "total": 2000,
+  "stunting": 654,
+  "pctStunting": 32.7,
+  "meanTinggiLaki": 73.76,
+  "meanTinggiPerempuan": 72.69
+ },
+ {
+  "bulan": 12,
+  "total": 2000,
+  "stunting": 571,
+  "pctStunting": 28.55,
+  "meanTinggiLaki": 75.74,
+  "meanTinggiPerempuan": 74.32
+ },
+ {
+  "bulan": 13,
+  "total": 2000,
+  "stunting": 584,
+  "pctStunting": 29.2,
+  "meanTinggiLaki": 77.05,
+  "meanTinggiPerempuan": 75.44
+ },
+ {
+  "bulan": 14,
+  "total": 2000,
+  "stunting": 599,
+  "pctStunting": 29.95,
+  "meanTinggiLaki": 77.49,
+  "meanTinggiPerempuan": 76.44
+ },
+ {
+  "bulan": 15,
+  "total": 2000,
+  "stunting": 634,
+  "pctStunting": 31.7,
+  "meanTinggiLaki": 78.5,
+  "meanTinggiPerempuan": 76.82
+ },
+ {
+  "bulan": 16,
+  "total": 2000,
+  "stunting": 564,
+  "pctStunting": 28.2,
+  "meanTinggiLaki": 80.19,
+  "meanTinggiPerempuan": 78.7
+ },
+ {
+  "bulan": 17,
+  "total": 2000,
+  "stunting": 596,
+  "pctStunting": 29.8,
+  "meanTinggiLaki": 81.22,
+  "meanTinggiPerempuan": 79.5
+ },
+ {
+  "bulan": 18,
+  "total": 2000,
+  "stunting": 600,
+  "pctStunting": 30.0,
+  "meanTinggiLaki": 81.75,
+  "meanTinggiPerempuan": 80.8
+ },
+ {
+  "bulan": 19,
+  "total": 2000,
+  "stunting": 648,
+  "pctStunting": 32.4,
+  "meanTinggiLaki": 82.67,
+  "meanTinggiPerempuan": 80.95
+ },
+ {
+  "bulan": 20,
+  "total": 2000,
+  "stunting": 581,
+  "pctStunting": 29.05,
+  "meanTinggiLaki": 83.95,
+  "meanTinggiPerempuan": 82.23
+ },
+ {
+  "bulan": 21,
+  "total": 2000,
+  "stunting": 541,
+  "pctStunting": 27.05,
+  "meanTinggiLaki": 85.42,
+  "meanTinggiPerempuan": 84.86
+ },
+ {
+  "bulan": 22,
+  "total": 2000,
+  "stunting": 526,
+  "pctStunting": 26.3,
+  "meanTinggiLaki": 86.1,
+  "meanTinggiPerempuan": 84.85
+ },
+ {
+  "bulan": 23,
+  "total": 2000,
+  "stunting": 557,
+  "pctStunting": 27.85,
+  "meanTinggiLaki": 87.25,
+  "meanTinggiPerempuan": 85.52
+ },
+ {
+  "bulan": 24,
+  "total": 2000,
+  "stunting": 540,
+  "pctStunting": 27.0,
+  "meanTinggiLaki": 87.08,
+  "meanTinggiPerempuan": 87.04
+ },
+ {
+  "bulan": 25,
+  "total": 2000,
+  "stunting": 545,
+  "pctStunting": 27.25,
+  "meanTinggiLaki": 88.51,
+  "meanTinggiPerempuan": 86.37
+ },
+ {
+  "bulan": 26,
+  "total": 2000,
+  "stunting": 508,
+  "pctStunting": 25.4,
+  "meanTinggiLaki": 89.22,
+  "meanTinggiPerempuan": 87.74
+ },
+ {
+  "bulan": 27,
+  "total": 2000,
+  "stunting": 535,
+  "pctStunting": 26.75,
+  "meanTinggiLaki": 89.67,
+  "meanTinggiPerempuan": 88.33
+ },
+ {
+  "bulan": 28,
+  "total": 2000,
+  "stunting": 539,
+  "pctStunting": 26.95,
+  "meanTinggiLaki": 90.6,
+  "meanTinggiPerempuan": 88.73
+ },
+ {
+  "bulan": 29,
+  "total": 2000,
+  "stunting": 537,
+  "pctStunting": 26.85,
+  "meanTinggiLaki": 91.27,
+  "meanTinggiPerempuan": 90.18
+ },
+ {
+  "bulan": 30,
+  "total": 2000,
+  "stunting": 532,
+  "pctStunting": 26.6,
+  "meanTinggiLaki": 92.38,
+  "meanTinggiPerempuan": 90.14
+ },
+ {
+  "bulan": 31,
+  "total": 2000,
+  "stunting": 564,
+  "pctStunting": 28.2,
+  "meanTinggiLaki": 92.48,
+  "meanTinggiPerempuan": 91.45
+ },
+ {
+  "bulan": 32,
+  "total": 2000,
+  "stunting": 656,
+  "pctStunting": 32.8,
+  "meanTinggiLaki": 89.9,
+  "meanTinggiPerempuan": 91.65
+ },
+ {
+  "bulan": 33,
+  "total": 2000,
+  "stunting": 531,
+  "pctStunting": 26.55,
+  "meanTinggiLaki": 93.76,
+  "meanTinggiPerempuan": 93.46
+ },
+ {
+  "bulan": 34,
+  "total": 2000,
+  "stunting": 528,
+  "pctStunting": 26.4,
+  "meanTinggiLaki": 94.99,
+  "meanTinggiPerempuan": 93.42
+ },
+ {
+  "bulan": 35,
+  "total": 2000,
+  "stunting": 521,
+  "pctStunting": 26.05,
+  "meanTinggiLaki": 95.45,
+  "meanTinggiPerempuan": 94.64
+ },
+ {
+  "bulan": 36,
+  "total": 2000,
+  "stunting": 503,
+  "pctStunting": 25.15,
+  "meanTinggiLaki": 95.65,
+  "meanTinggiPerempuan": 95.1
+ },
+ {
+  "bulan": 37,
+  "total": 2000,
+  "stunting": 540,
+  "pctStunting": 27.0,
+  "meanTinggiLaki": 96.65,
+  "meanTinggiPerempuan": 95.38
+ },
+ {
+  "bulan": 38,
+  "total": 2000,
+  "stunting": 541,
+  "pctStunting": 27.05,
+  "meanTinggiLaki": 96.9,
+  "meanTinggiPerempuan": 96.22
+ },
+ {
+  "bulan": 39,
+  "total": 2000,
+  "stunting": 537,
+  "pctStunting": 26.85,
+  "meanTinggiLaki": 97.26,
+  "meanTinggiPerempuan": 96.48
+ },
+ {
+  "bulan": 40,
+  "total": 2000,
+  "stunting": 453,
+  "pctStunting": 22.65,
+  "meanTinggiLaki": 98.3,
+  "meanTinggiPerempuan": 98.78
+ },
+ {
+  "bulan": 41,
+  "total": 2000,
+  "stunting": 490,
+  "pctStunting": 24.5,
+  "meanTinggiLaki": 99.63,
+  "meanTinggiPerempuan": 98.19
+ },
+ {
+  "bulan": 42,
+  "total": 2000,
+  "stunting": 391,
+  "pctStunting": 19.55,
+  "meanTinggiLaki": 101.38,
+  "meanTinggiPerempuan": 99.31
+ },
+ {
+  "bulan": 43,
+  "total": 2000,
+  "stunting": 610,
+  "pctStunting": 30.5,
+  "meanTinggiLaki": 98.27,
+  "meanTinggiPerempuan": 98.98
+ },
+ {
+  "bulan": 44,
+  "total": 2000,
+  "stunting": 538,
+  "pctStunting": 26.9,
+  "meanTinggiLaki": 100.14,
+  "meanTinggiPerempuan": 99.96
+ },
+ {
+  "bulan": 45,
+  "total": 2000,
+  "stunting": 543,
+  "pctStunting": 27.15,
+  "meanTinggiLaki": 101.02,
+  "meanTinggiPerempuan": 100.57
+ },
+ {
+  "bulan": 46,
+  "total": 2000,
+  "stunting": 514,
+  "pctStunting": 25.7,
+  "meanTinggiLaki": 101.53,
+  "meanTinggiPerempuan": 101.51
+ },
+ {
+  "bulan": 47,
+  "total": 2000,
+  "stunting": 536,
+  "pctStunting": 26.8,
+  "meanTinggiLaki": 102.37,
+  "meanTinggiPerempuan": 101.75
+ },
+ {
+  "bulan": 48,
+  "total": 2000,
+  "stunting": 511,
+  "pctStunting": 25.55,
+  "meanTinggiLaki": 102.54,
+  "meanTinggiPerempuan": 102.52
+ },
+ {
+  "bulan": 49,
+  "total": 2000,
+  "stunting": 506,
+  "pctStunting": 25.3,
+  "meanTinggiLaki": 103.39,
+  "meanTinggiPerempuan": 103.13
+ },
+ {
+  "bulan": 50,
+  "total": 2000,
+  "stunting": 506,
+  "pctStunting": 25.3,
+  "meanTinggiLaki": 104.42,
+  "meanTinggiPerempuan": 103.67
+ },
+ {
+  "bulan": 51,
+  "total": 2000,
+  "stunting": 488,
+  "pctStunting": 24.4,
+  "meanTinggiLaki": 104.8,
+  "meanTinggiPerempuan": 104.2
+ },
+ {
+  "bulan": 52,
+  "total": 2000,
+  "stunting": 517,
+  "pctStunting": 25.85,
+  "meanTinggiLaki": 104.57,
+  "meanTinggiPerempuan": 104.68
+ },
+ {
+  "bulan": 53,
+  "total": 2000,
+  "stunting": 546,
+  "pctStunting": 27.3,
+  "meanTinggiLaki": 105.52,
+  "meanTinggiPerempuan": 105.14
+ },
+ {
+  "bulan": 54,
+  "total": 2000,
+  "stunting": 522,
+  "pctStunting": 26.1,
+  "meanTinggiLaki": 106.14,
+  "meanTinggiPerempuan": 105.73
+ },
+ {
+  "bulan": 55,
+  "total": 2000,
+  "stunting": 532,
+  "pctStunting": 26.6,
+  "meanTinggiLaki": 106.17,
+  "meanTinggiPerempuan": 106.39
+ },
+ {
+  "bulan": 56,
+  "total": 2000,
+  "stunting": 537,
+  "pctStunting": 26.85,
+  "meanTinggiLaki": 107.29,
+  "meanTinggiPerempuan": 106.82
+ },
+ {
+  "bulan": 57,
+  "total": 2000,
+  "stunting": 502,
+  "pctStunting": 25.1,
+  "meanTinggiLaki": 107.72,
+  "meanTinggiPerempuan": 107.65
+ },
+ {
+  "bulan": 58,
+  "total": 2000,
+  "stunting": 499,
+  "pctStunting": 24.95,
+  "meanTinggiLaki": 107.81,
+  "meanTinggiPerempuan": 108.65
+ },
+ {
+  "bulan": 59,
+  "total": 2000,
+  "stunting": 528,
+  "pctStunting": 26.4,
+  "meanTinggiLaki": 108.88,
+  "meanTinggiPerempuan": 108.9
+ },
+ {
+  "bulan": 60,
+  "total": 2000,
+  "stunting": 513,
+  "pctStunting": 25.65,
+  "meanTinggiLaki": 109.6,
+  "meanTinggiPerempuan": 109.18
+ }
+]

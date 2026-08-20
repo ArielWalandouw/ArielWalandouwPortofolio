@@ -6,7 +6,13 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "data:kesehatan": "python scripts/generate-kesehatan.py",
+    "data:kredit": "python scripts/generate-kredit.py",
+    "data:stunting": "python scripts/generate-stunting.py",
+    "data:sulut": "python scripts/generate-sulut.py",
+    "data:retail": "python scripts/generate-retail.py",
+    "data:kredit-bi": "python scripts/generate-kredit-bi.py"
   },
   "dependencies": {
     "chart.js": "^4.5.1",

@@ -1,0 +1,26 @@
+[
+ {
+  "segment": "Bronze",
+  "total": 11842183.91,
+  "trx": 16009,
+  "customer": 1199
+ },
+ {
+  "segment": "Silver",
+  "total": 8998188.11,
+  "trx": 12065,
+  "customer": 904
+ },
+ {
+  "segment": "Gold",
+  "total": 5753007.76,
+  "trx": 7867,
+  "customer": 587
+ },
+ {
+  "segment": "Platinum",
+  "total": 2950786.58,
+  "trx": 4059,
+  "customer": 310
+ }
+]

@@ -1,0 +1,173 @@
+[
+ {
+  "label": "35-39",
+  "counts": {
+   "severely stunted": 0,
+   "stunted": 0,
+   "normal": 0,
+   "tinggi": 0
+  }
+ },
+ {
+  "label": "40-44",
+  "counts": {
+   "severely stunted": 428,
+   "stunted": 17,
+   "normal": 0,
+   "tinggi": 0
+  }
+ },
+ {
+  "label": "45-49",
+  "counts": {
+   "severely stunted": 581,
+   "stunted": 114,
+   "normal": 323,
+   "tinggi": 0
+  }
+ },
+ {
+  "label": "50-54",
+  "counts": {
+   "severely stunted": 883,
+   "stunted": 168,
+   "normal": 763,
+   "tinggi": 0
+  }
+ },
+ {
+  "label": "55-59",
+  "counts": {
+   "severely stunted": 1325,
+   "stunted": 320,
+   "normal": 822,
+   "tinggi": 384
+  }
+ },
+ {
+  "label": "60-64",
+  "counts": {
+   "severely stunted": 1224,
+   "stunted": 440,
+   "normal": 1262,
+   "tinggi": 292
+  }
+ },
+ {
+  "label": "65-69",
+  "counts": {
+   "severely stunted": 1658,
+   "stunted": 613,
+   "normal": 1855,
+   "tinggi": 746
+  }
+ },
+ {
+  "label": "70-74",
+  "counts": {
+   "severely stunted": 1904,
+   "stunted": 947,
+   "normal": 2567,
+   "tinggi": 1081
+  }
+ },
+ {
+  "label": "75-79",
+  "counts": {
+   "severely stunted": 2247,
+   "stunted": 1240,
+   "normal": 3349,
+   "tinggi": 1271
+  }
+ },
+ {
+  "label": "80-84",
+  "counts": {
+   "severely stunted": 1984,
+   "stunted": 1483,
+   "normal": 4564,
+   "tinggi": 1294
+  }
+ },
+ {
+  "label": "85-89",
+  "counts": {
+   "severely stunted": 2154,
+   "stunted": 1866,
+   "normal": 5295,
+   "tinggi": 1287
+  }
+ },
+ {
+  "label": "90-94",
+  "counts": {
+   "severely stunted": 1886,
+   "stunted": 2220,
+   "normal": 6408,
+   "tinggi": 1184
+  }
+ },
+ {
+  "label": "95-99",
+  "counts": {
+   "severely stunted": 61,
+   "stunted": 1745,
+   "normal": 7324,
+   "tinggi": 1448
+  }
+ },
+ {
+  "label": "100-104",
+  "counts": {
+   "severely stunted": 0,
+   "stunted": 29,
+   "normal": 7586,
+   "tinggi": 1380
+  }
+ },
+ {
+  "label": "105-109",
+  "counts": {
+   "severely stunted": 0,
+   "stunted": 0,
+   "normal": 6006,
+   "tinggi": 1435
+  }
+ },
+ {
+  "label": "110-114",
+  "counts": {
+   "severely stunted": 0,
+   "stunted": 0,
+   "normal": 4349,
+   "tinggi": 1307
+  }
+ },
+ {
+  "label": "115-119",
+  "counts": {
+   "severely stunted": 0,
+   "stunted": 0,
+   "normal": 2515,
+   "tinggi": 1166
+  }
+ },
+ {
+  "label": "120-124",
+  "counts": {
+   "severely stunted": 0,
+   "stunted": 0,
+   "normal": 749,
+   "tinggi": 1247
+  }
+ },
+ {
+  "label": "125-129",
+  "counts": {
+   "severely stunted": 0,
+   "stunted": 0,
+   "normal": 0,
+   "tinggi": 371
+  }
+ }
+]

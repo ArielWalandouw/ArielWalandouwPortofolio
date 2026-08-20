@@ -1,0 +1,191 @@
+============================================================
+KLASIFIKASI RISIKO KREDIT — CREDIT SCORING
+Penjelasan Detail Proyek
+============================================================
+
+Proyek ini adalah credit scoring model untuk sektor perbankan:
+memprediksi probabilitas seorang nasabah gagal bayar (default)
+dalam 2 tahun ke depan, lalu menampilkannya sebagai dashboard
+interaktif di /kredit dan mengintegrasikannya ke halaman portfolio.
+
+
+------------------------------------------------------------
+1. TUJUAN & KONSEP BISNIS
+------------------------------------------------------------
+Di dunia perbankan, sebelum memberi kredit, bank menilai
+kelayakan calon nasabah. Proyek ini mensimulasikan itu:
+
+  - Target : SeriousDlqin2yrs — nasabah yang mengalami tunggakan
+             >= 90 hari dalam 2 tahun (label 1) versus yang
+             lancar (label 0).
+  - Output : probabilitas default (0-100%) + kategori risiko
+             (Rendah/Sedang/Tinggi) + alasan mengapa risiko
+             tinggi/rendah.
+
+Proyek ini melengkapi 2 proyek data lain di portfolio
+(kesehatan = clustering, stunting = klasifikasi kesehatan)
+dengan menunjukkan kemampuan pindah domain ke bidang FINANSIAL
+menggunakan teknik yang lebih canggih (kalibrasi probabilitas
++ interpretability).
+
+
+------------------------------------------------------------
+2. DATASET
+------------------------------------------------------------
+  - Sumber  : Kaggle — "Give Me Some Credit" (FICO)
+  - Ukuran  : 150.000 nasabah, 11 kolom
+  - Target  : SeriousDlqin2yrs (1 = default)
+  - Imbalance: 10.026 default (6,68%) vs 139.974 lancar
+  - Lokasi  : public/Project/dataset/cs-training.csv (7,2 MB)
+
+10 fitur prediktor:
+  1. RevolvingUtilizationOfUnsecuredLines  (utilisasi limit kartu kredit)
+  2. age                                    (usia)
+  3. NumberOfTime30-59DaysPastDueNotWorse  (jumlah telat 30-59 hari)
+  4. DebtRatio                              (rasio utang/pendapatan)
+  5. MonthlyIncome                          (pendapatan bulanan, USD)
+  6. NumberOfOpenCreditLinesAndLoans        (jumlah kredit/limit aktif)
+  7. NumberOfTimes90DaysLate                (jumlah telat >= 90 hari)
+  8. NumberRealEstateLoansOrLines           (jumlah KPR/property)
+  9. NumberOfTime60-89DaysPastDueNotWorse  (jumlah telat 60-89 hari)
+  10. NumberOfDependents                    (jumlah tanggungan)
+
+
+------------------------------------------------------------
+3. PIPELINE (scripts/generate-kredit.py)
+------------------------------------------------------------
+Mengikuti pola generate-kesehatan.py: skrip Python memproses
+data mentah menjadi JSON agregat di src/lib/kredit/ (bukan
+150k baris, hanya ringkasan + parameter model sehingga file
+kecil untuk frontend statis).
+
+Langkah:
+  1. Pembersihan: buang kolom ID; imputasi median untuk
+     MonthlyIncome & NumberOfDependents yang kosong.
+  2. Outlier/data error: utilisasi limit dibatasi 0-100%
+     (nilai >1 = error), usia dibatasi 18-110, pendapatan
+     di-winsorize di persentil 99 (mencegah ekstrem
+     mendistorsi standardisasi).
+  3. Split: 80:20 stratified (train 120.000 / test 30.000)
+     sehingga proporsi default terjaga di kedua set.
+  4. Standardisasi z-score untuk Logistic Regression.
+  5. Training 3 model (semua sklearn, tanpa dependency baru):
+       - Logistic Regression (class_weight="balanced")
+       - Random Forest (150 trees, class_weight="balanced")
+       - Gradient Boosting (120 trees, depth 3)
+  6. Kalibrasi Platt pada LR: karena class_weight=balanced
+     membuat probabilitas bias (terlalu tinggi), model LR
+     di-fit di 80% data latih, lalu sigmoid
+     p = sigmoid(a*logit + b) di-fit di 20% sisanya. Ini
+     membuat probabilitas demo selaras dengan tingkat default
+     aktual. Skrip menyimpan calA & calB yang direproduksi
+     persis di frontend.
+  7. Ekstraksi output JSON:
+       - summary.json      : statistik, sumber, split, model terbaik
+       - model_hasil.json  : metrik 3 model, kurva ROC (70 titik),
+                             confusion matrix, feature importance
+       - demo.json         : koefisien LR + mean/scale scaler +
+                             calA/calB + rentang input
+       - distribusi.json   : agregat untuk chart EDA
+
+
+------------------------------------------------------------
+4. HASIL MODEL
+------------------------------------------------------------
+Evaluasi pada 30.000 data uji:
+
+  Model              Accuracy  Precision  Recall  F1      ROC-AUC
+  -----------------  --------  ---------  ------  ------  -------
+  Logistic Reg.      0.933     0.537      0.018   0.035   0.833
+  Random Forest      0.936     0.582      0.158   0.249   0.839
+  Gradient Boosting  0.938     0.604      0.204   0.305   0.868
+
+Poin penting:
+  - Dataset sangat tidak seimbang (6,7% default), sehingga
+    ROC-AUC menjadi metrik utama karena mengukur kemampuan
+    model mengurutkan risiko tanpa bergantung ambang.
+  - Recall rendah di ambang 0,5 adalah konsekuensi nyata dari
+    imbalanced data, bukan kelemahan model; di dunia nyata
+    bank menurunkan ambang keputusan untuk menangkap lebih
+    banyak default.
+  - Gradient Boosting terbaik (AUC 0,868).
+
+Feature importance (dari RF & GB): utilasi limit, keterlambatan
+>= 90 hari, dan riwayat telat 30-59 hari adalah pendorong risiko
+terkuat — konsisten dengan intuisi kredit.
+
+
+------------------------------------------------------------
+5. ARSITEKTUR FRONTEND
+------------------------------------------------------------
+Mengikuti persis pola halaman /kesehatan dan /stunting:
+
+  src/app/kredit/
+    layout.tsx     -> metadata + FontAwesome + <div class="krd-app">
+    kredit.css     -> tema banking (teal/emerald), class krd-*
+    ChartCard.tsx  -> wrapper Chart.js (krd-card)
+    page.tsx       -> halaman utama ("use client", data dari JSON)
+
+  src/lib/kredit/
+    types.ts       -> tipe TS + metadata fitur (label ID) +
+                      warna risiko/model
+    predict.ts     -> reimplementasi model LR + kalibrasi di browser
+    *.json         -> hasil pipeline Python
+
+Section halaman:
+  1. Navbar        -> link anchor + tombol "Kembali ke Portfolio"
+  2. Hero          -> judul, sumber data, meta (150k nasabah,
+                      default rate 6,68%, 10 fitur, AUC 0,868)
+  3. KPI           -> total nasabah, jumlah default/lancar,
+                      model terbaik
+  4. Gambaran Data -> 5 chart: distribusi kelas (doughnut),
+                      default rate per usia/utilasi/pendapatan
+                      (bar), riwayat keterlambatan (grouped bar)
+  5. Evaluasi Model-> chart metrik, kurva ROC, feature importance,
+                      3 confusion matrix, tabel perbandingan
+  6. Demo Interaktif-> form 10 input nasabah -> hasil prediksi live
+  7. Metodologi    -> penjelasan cleaning, imbalance, kalibrasi,
+                      dan formula demo
+
+
+------------------------------------------------------------
+6. DEMO INTERAKTIF
+------------------------------------------------------------
+src/lib/kredit/predict.ts menjalankan ulang model TANPA server
+atau Python, murni di browser:
+
+  z_i   = (x_i - mean_i) / scale_i     (standardisasi, demo.json)
+  logit = b0 + SUM(b_i * z_i)          (koefisien LR, demo.json)
+  p     = sigmoid(a * logit + b)       (kalibrasi Platt, a & b)
+
+Kategori risiko (threshold dari demo.json):
+  - p < 5%    -> Risiko Rendah  (hijau)
+  - 5-10%     -> Risiko Sedang  (kuning)
+  - p >= 10%  -> Risiko Tinggi  (merah)
+
+Hasil menampilkan:
+  - Probabilitas default + gauge bar + badge kategori + saran
+    (mis. "perlu agunan/penolakan")
+  - Pendorong risiko (fitur dengan kontribusi b_i*z_i positif
+    terbesar) dan peredam risiko (negatif) dengan bar relatif
+    yang menjelaskan MENGAPA nasabah berisiko.
+
+Hasil kalibrasi terverifikasi:
+  - Profil median   -> 3,9%
+  - Profil berisiko -> 26%
+  - Profil aman     -> 2,4%
+
+
+------------------------------------------------------------
+7. REGENERASI & INTEGRASI
+------------------------------------------------------------
+  - Regenerasi data: npm run data:kredit
+    (menjalankan python scripts/generate-kredit.py; butuh
+    Python + pandas/sklearn/numpy yang sudah tersedia)
+  - Integrasi portfolio: entri baru di src/data/content.ts
+    (kategori "Machine Learning", demoUrl "/kredit",
+    accent #0d9488) — muncul otomatis di grid Projects.
+
+Verifikasi yang dilakukan: lint 0 error, npm run build sukses,
+/kredit ter-render statis, dan semua section terkonfirmasi
+muncul saat runtime (HTTP 200).

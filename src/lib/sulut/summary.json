@@ -1,0 +1,43 @@
+{
+ "tahun": "2023",
+ "provinsi": "Sulawesi Utara",
+ "sumber": "Profil Kesehatan Kabupaten/Kota 2023 — Kementerian Kesehatan RI",
+ "jumlahKab": 15,
+ "jumlahPenduduk": 2564176,
+ "medianIndeks": 54.2,
+ "indeksTertinggi": {
+  "kabupaten": "Kota Manado",
+  "indeks": 68.3
+ },
+ "indeksTerendah": {
+  "kabupaten": "Minahasa Tenggara",
+  "indeks": 27.0
+ },
+ "distribusiKlaster": {
+  "Rentan": 4,
+  "Menengah": 4,
+  "Sehat": 3,
+  "Sehat Tinggi": 4,
+  "Sangat Sehat": 0
+ },
+ "klaster": [
+  "Rentan",
+  "Menengah",
+  "Sehat",
+  "Sehat Tinggi",
+  "Sangat Sehat"
+ ],
+ "fitur": [
+  "cnrTb",
+  "tcTb",
+  "tbAnak",
+  "apiMalaria",
+  "sanitasi",
+  "stbm",
+  "airMinum",
+  "tfu",
+  "dokter",
+  "perawat",
+  "bidan"
+ ]
+}

@@ -1,0 +1,72 @@
+[
+ {
+  "produk": "Pelanggan 2795",
+  "kategori": "Kesehatan & Kecantikan",
+  "qty": 89,
+  "total": 26397.74,
+  "avgUnit": 296.6
+ },
+ {
+  "produk": "Pelanggan 133",
+  "kategori": "Fashion",
+  "qty": 92,
+  "total": 24832.95,
+  "avgUnit": 269.92
+ },
+ {
+  "produk": "Pelanggan 620",
+  "kategori": "Fashion",
+  "qty": 76,
+  "total": 23971.04,
+  "avgUnit": 315.41
+ },
+ {
+  "produk": "Pelanggan 2935",
+  "kategori": "Fashion",
+  "qty": 80,
+  "total": 21830.34,
+  "avgUnit": 272.88
+ },
+ {
+  "produk": "Pelanggan 2581",
+  "kategori": "Fashion",
+  "qty": 66,
+  "total": 21057.16,
+  "avgUnit": 319.05
+ },
+ {
+  "produk": "Pelanggan 1215",
+  "kategori": "Makanan & Minuman",
+  "qty": 86,
+  "total": 19890.78,
+  "avgUnit": 231.29
+ },
+ {
+  "produk": "Pelanggan 2151",
+  "kategori": "Fashion",
+  "qty": 69,
+  "total": 19790.17,
+  "avgUnit": 286.81
+ },
+ {
+  "produk": "Pelanggan 2974",
+  "kategori": "Makanan & Minuman",
+  "qty": 72,
+  "total": 19727.54,
+  "avgUnit": 273.99
+ },
+ {
+  "produk": "Pelanggan 2013",
+  "kategori": "Kesehatan & Kecantikan",
+  "qty": 59,
+  "total": 19626.85,
+  "avgUnit": 332.66
+ },
+ {
+  "produk": "Pelanggan 971",
+  "kategori": "Makanan & Minuman",
+  "qty": 70,
+  "total": 19609.8,
+  "avgUnit": 280.14
+ }
+]

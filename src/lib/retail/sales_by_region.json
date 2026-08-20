@@ -1,0 +1,51 @@
+[
+ {
+  "region": "Jakarta",
+  "total": 8949180.89,
+  "trx": 12065,
+  "avgOrder": 741.75,
+  "pctRevenue": 30.29
+ },
+ {
+  "region": "Jawa Barat",
+  "total": 5892463.96,
+  "trx": 8084,
+  "avgOrder": 728.9,
+  "pctRevenue": 19.94
+ },
+ {
+  "region": "Jawa Timur",
+  "total": 4518503.36,
+  "trx": 6082,
+  "avgOrder": 742.93,
+  "pctRevenue": 15.29
+ },
+ {
+  "region": "Sumatera Utara",
+  "total": 3626913.9,
+  "trx": 4850,
+  "avgOrder": 747.82,
+  "pctRevenue": 12.28
+ },
+ {
+  "region": "Sulawesi Utara",
+  "total": 2689875.15,
+  "trx": 3608,
+  "avgOrder": 745.53,
+  "pctRevenue": 9.1
+ },
+ {
+  "region": "Kalimantan Timur",
+  "total": 2369669.5,
+  "trx": 3224,
+  "avgOrder": 735.01,
+  "pctRevenue": 8.02
+ },
+ {
+  "region": "Bali",
+  "total": 1497559.61,
+  "trx": 2087,
+  "avgOrder": 717.57,
+  "pctRevenue": 5.07
+ }
+]

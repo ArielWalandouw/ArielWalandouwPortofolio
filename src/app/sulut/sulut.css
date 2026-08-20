@@ -1,0 +1,485 @@
+/* ============================================================
+   Scoped CSS — Dashboard Profil Kesehatan Sulawesi Utara
+   ============================================================ */
+.slt-app {
+  --slt-biru: #0ea5e9;
+  --slt-hijau: #10b981;
+  --slt-toska: #0d9488;
+  --slt-amber: #f59e0b;
+  --slt-merah: #ef4444;
+  --slt-tinta: #0d3b66;
+  --slt-tinta-muda: #4a6b8a;
+  --slt-bg: #f2f7fb;
+  --slt-card: #ffffff;
+  --slt-border: #dfeaf3;
+  --slt-muted: #94a3b8;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: var(--slt-tinta);
+  background: var(--slt-bg);
+  min-height: 100vh;
+  line-height: 1.6;
+}
+
+.slt-app *,
+.slt-app *::before,
+.slt-app *::after {
+  box-sizing: border-box;
+}
+
+.slt-app a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.slt-app button {
+  font-family: inherit;
+}
+
+.slt-app code {
+  font-family: Consolas, "Courier New", monospace;
+  background: #eef4fa;
+  padding: 1px 6px;
+  border-radius: 6px;
+  font-size: 0.85em;
+}
+
+/* ================= NAVBAR ================= */
+.slt-nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--slt-border);
+}
+
+.slt-nav-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 12px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.slt-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.slt-brand > i {
+  font-size: 1.5rem;
+  color: var(--slt-hijau);
+  background: rgba(16, 185, 129, 0.12);
+  border-radius: 12px;
+  width: 46px;
+  height: 46px;
+  display: grid;
+  place-items: center;
+}
+
+.slt-brand strong {
+  display: block;
+  font-size: 1rem;
+  color: var(--slt-tinta);
+}
+
+.slt-brand span {
+  display: block;
+  font-size: 0.75rem;
+  color: var(--slt-tinta-muda);
+}
+
+.slt-nav-links {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.slt-nav-links a {
+  padding: 8px 12px;
+  border-radius: 10px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--slt-tinta-muda);
+  transition: background 0.2s, color 0.2s;
+}
+
+.slt-nav-links > a:hover {
+  background: rgba(14, 165, 233, 0.1);
+  color: var(--slt-tinta);
+}
+
+.slt-btn-ghost {
+  border: 1px solid var(--slt-border);
+  background: #fff;
+  color: var(--slt-tinta) !important;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.slt-btn-ghost:hover {
+  border-color: var(--slt-biru);
+}
+
+/* ================= HERO ================= */
+.slt-hero {
+  background:
+    radial-gradient(900px 420px at 85% -10%, rgba(14, 165, 233, 0.14), transparent 60%),
+    radial-gradient(700px 380px at 8% 0%, rgba(16, 185, 129, 0.12), transparent 55%),
+    linear-gradient(180deg, #eef9ff 0%, var(--slt-bg) 100%);
+  border-bottom: 1px solid var(--slt-border);
+}
+
+.slt-hero-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 64px 24px 56px;
+}
+
+.slt-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(14, 165, 233, 0.1);
+  color: var(--slt-biru);
+  border: 1px solid rgba(14, 165, 233, 0.25);
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.slt-hero h1 {
+  font-size: clamp(1.9rem, 4vw, 2.9rem);
+  line-height: 1.15;
+  font-weight: 800;
+  margin: 18px 0 14px;
+  color: var(--slt-tinta);
+}
+
+.slt-hero h1 span {
+  color: var(--slt-biru);
+}
+
+.slt-hero p {
+  max-width: 780px;
+  color: var(--slt-tinta-muda);
+  font-size: 1.02rem;
+  margin-bottom: 26px;
+}
+
+.slt-hero-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.slt-hero-meta span {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #fff;
+  border: 1px solid var(--slt-border);
+  border-radius: 12px;
+  padding: 9px 14px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.slt-hero-meta i {
+  color: var(--slt-toska);
+}
+
+/* ================= LAYOUT UMUM ================= */
+.slt-main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 8px 24px 40px;
+}
+
+.slt-section {
+  margin-top: 48px;
+}
+
+.slt-section-head {
+  margin-bottom: 20px;
+}
+
+.slt-section-head h2 {
+  font-size: 1.35rem;
+  color: var(--slt-tinta);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.slt-section-head h2 i {
+  color: var(--slt-biru);
+}
+
+.slt-section-head p {
+  color: var(--slt-tinta-muda);
+  margin-top: 6px;
+  max-width: 760px;
+  font-size: 0.93rem;
+}
+
+/* ================= KPI ================= */
+.slt-kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.slt-kpi {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background: var(--slt-card);
+  border: 1px solid var(--slt-border);
+  border-radius: 16px;
+  padding: 18px;
+  box-shadow: 0 2px 10px rgba(13, 59, 102, 0.04);
+}
+
+.slt-kpi-icon {
+  width: 46px;
+  height: 46px;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  font-size: 1.15rem;
+  flex-shrink: 0;
+}
+
+.slt-kpi-icon.biru { background: rgba(14, 165, 233, 0.14); color: var(--slt-biru); }
+.slt-kpi-icon.hijau { background: rgba(16, 185, 129, 0.14); color: var(--slt-hijau); }
+.slt-kpi-icon.toska { background: rgba(13, 148, 136, 0.14); color: var(--slt-toska); }
+.slt-kpi-icon.merah { background: rgba(239, 68, 68, 0.12); color: var(--slt-merah); }
+.slt-kpi-icon.emas { background: rgba(245, 158, 11, 0.14); color: var(--slt-amber); }
+
+.slt-kpi-label {
+  display: block;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--slt-muted);
+  font-weight: 700;
+}
+
+.slt-kpi strong {
+  display: block;
+  font-size: 1.05rem;
+  color: var(--slt-tinta);
+  line-height: 1.3;
+}
+
+.slt-kpi small {
+  color: var(--slt-tinta-muda);
+  font-size: 0.78rem;
+}
+
+/* ================= GRID & KARTU ================= */
+.slt-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+  gap: 20px;
+}
+
+.slt-card {
+  background: var(--slt-card);
+  border: 1px solid var(--slt-border);
+  border-radius: 16px;
+  padding: 18px;
+  box-shadow: 0 2px 10px rgba(13, 59, 102, 0.04);
+}
+
+.slt-card-head h3 {
+  font-size: 0.98rem;
+  color: var(--slt-tinta);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.slt-card-head h3 i {
+  color: var(--slt-biru);
+}
+
+.slt-card-head p {
+  font-size: 0.8rem;
+  color: var(--slt-muted);
+  margin-top: 2px;
+}
+
+.slt-chart-wrap {
+  position: relative;
+  margin-top: 12px;
+}
+
+/* ================= TABEL ================= */
+.slt-table-wrap {
+  background: #fff;
+  border: 1px solid var(--slt-border);
+  border-radius: 16px;
+  overflow: auto;
+  box-shadow: 0 2px 10px rgba(13, 59, 102, 0.04);
+}
+
+.slt-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.86rem;
+  min-width: 640px;
+}
+
+.slt-table th {
+  text-align: left;
+  padding: 12px 14px;
+  background: #f4f9fc;
+  color: var(--slt-tinta-muda);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  border-bottom: 1px solid var(--slt-border);
+  white-space: nowrap;
+}
+
+.slt-table td {
+  padding: 11px 14px;
+  border-bottom: 1px solid #f1f5f9;
+  color: var(--slt-tinta);
+  white-space: nowrap;
+}
+
+.slt-table tbody tr:hover {
+  background: #f4fafd;
+}
+
+.slt-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.slt-strong {
+  font-weight: 700;
+}
+
+.slt-dot {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  margin-right: 7px;
+  vertical-align: middle;
+}
+
+/* ================= FILTER ================= */
+.slt-filters {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.slt-filters select,
+.slt-filters input {
+  border: 1px solid var(--slt-border);
+  border-radius: 10px;
+  padding: 9px 12px;
+  font-size: 0.88rem;
+  color: var(--slt-tinta);
+  background: #fff;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.slt-filters select:focus,
+.slt-filters input:focus {
+  border-color: var(--slt-biru);
+  box-shadow: 0 0 0 3px rgba(14, 165, 233, 0.15);
+}
+
+.slt-filter-count {
+  margin-left: auto;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--slt-tinta-muda);
+}
+
+/* ================= SQL ================= */
+.slt-sql {
+  background: #0d3b66;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 16px rgba(13, 59, 102, 0.18);
+}
+
+.slt-sql-tabs {
+  display: flex;
+  gap: 4px;
+  padding: 10px;
+  background: rgba(255, 255, 255, 0.06);
+  overflow-x: auto;
+}
+
+.slt-sql-tabs button {
+  border: none;
+  background: transparent;
+  color: #b9d4ec;
+  padding: 8px 14px;
+  border-radius: 9px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.2s, color 0.2s;
+}
+
+.slt-sql-tabs button:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+}
+
+.slt-sql-tabs button.is-active {
+  background: #14b8a6;
+  color: #fff;
+}
+
+.slt-sql-block {
+  margin: 0;
+  padding: 18px 20px;
+  font-family: Consolas, "Courier New", monospace;
+  font-size: 0.82rem;
+  line-height: 1.6;
+  color: #d7e6f5;
+  overflow-x: auto;
+}
+
+/* ================= FOOTER ================= */
+.slt-footer {
+  border-top: 1px solid var(--slt-border);
+  background: #fff;
+  padding: 26px 24px;
+  text-align: center;
+  color: var(--slt-tinta-muda);
+  font-size: 0.85rem;
+}
+
+@media (max-width: 720px) {
+  .slt-main {
+    padding: 8px 14px 32px;
+  }
+  .slt-hero-inner {
+    padding: 44px 18px 40px;
+  }
+  .slt-grid-2 {
+    grid-template-columns: 1fr;
+  }
+}

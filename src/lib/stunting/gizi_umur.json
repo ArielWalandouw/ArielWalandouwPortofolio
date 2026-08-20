@@ -1,0 +1,52 @@
+[
+ {
+  "label": "0-11 bulan",
+  "total": 22999,
+  "counts": {
+   "severely stunted": 5353,
+   "stunted": 1891,
+   "normal": 9463,
+   "tinggi": 6292
+  }
+ },
+ {
+  "label": "12-23 bulan",
+  "total": 24000,
+  "counts": {
+   "severely stunted": 4379,
+   "stunted": 2622,
+   "normal": 12694,
+   "tinggi": 4305
+  }
+ },
+ {
+  "label": "24-35 bulan",
+  "total": 24000,
+  "counts": {
+   "severely stunted": 3789,
+   "stunted": 2747,
+   "normal": 13835,
+   "tinggi": 3629
+  }
+ },
+ {
+  "label": "36-47 bulan",
+  "total": 24000,
+  "counts": {
+   "severely stunted": 3101,
+   "stunted": 3095,
+   "normal": 15136,
+   "tinggi": 2668
+  }
+ },
+ {
+  "label": "48-60 bulan",
+  "total": 26000,
+  "counts": {
+   "severely stunted": 3247,
+   "stunted": 3460,
+   "normal": 16627,
+   "tinggi": 2666
+  }
+ }
+]

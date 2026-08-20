@@ -1,0 +1,24 @@
+{
+ "total": 150000,
+ "kelas": 2,
+ "baik": 139974,
+ "buruk": 10026,
+ "defaultRate": 6.68,
+ "jumlahFitur": 10,
+ "sumber": "Kaggle — Give Me Some Credit (FICO). Data kredit anonim 150.000 nasabah",
+ "tahun": "2025",
+ "split": {
+  "train": 120000,
+  "test": 30000,
+  "metode": "80:20 stratified"
+ },
+ "modelTerbaik": "Gradient Boosting",
+ "aucTerbaik": 0.868,
+ "thresholdRendah": 0.05,
+ "thresholdTinggi": 0.1,
+ "imputasi": [
+  "MonthlyIncome",
+  "NumberOfDependents"
+ ],
+ "metode": "Logistic Regression (class_weight=balanced) + Random Forest + Gradient Boosting; fitur distandarisasi; probabilitas LR dikalibrasi Platt (sigmoid) pada 20% data latih; metrik utama ROC-AUC"
+}

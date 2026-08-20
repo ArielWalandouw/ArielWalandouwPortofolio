@@ -1,0 +1,52 @@
+{
+ "uji": 24200,
+ "metode": "GridSearchCV + cross-validation, 80:20 split",
+ "label": {
+  "severely stunted": "Sangat Pendek",
+  "stunted": "Pendek",
+  "normal": "Normal",
+  "tinggi": "Tinggi"
+ },
+ "models": [
+  {
+   "nama": "Random Forest",
+   "accuracy": 99.9,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "auc": 1.0
+  },
+  {
+   "nama": "Gradient Boosting",
+   "accuracy": 96.1,
+   "precision": 0.96,
+   "recall": 0.93,
+   "f1": 0.94,
+   "auc": 1.0
+  },
+  {
+   "nama": "AdaBoost",
+   "accuracy": 63.34,
+   "precision": 0.67,
+   "recall": 0.41,
+   "f1": 0.4,
+   "auc": 0.85
+  },
+  {
+   "nama": "Bagging (KNN)",
+   "accuracy": 99.73,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "auc": 1.0
+  },
+  {
+   "nama": "Stacking",
+   "accuracy": 99.92,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "auc": 1.0
+  }
+ ]
+}

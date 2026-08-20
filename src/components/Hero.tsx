@@ -5,7 +5,6 @@ import { User } from "lucide-react";
 import Image from "next/image";
 import { useState } from "react";
 import { profile } from "@/data/content";
-import { Button } from "@/components/ui";
 
 function HeroVisual() {
   const [photoState, setPhotoState] = useState<"pending" | "ok" | "error">(
@@ -90,17 +89,6 @@ export function Hero() {
           >
             {profile.tagline}
           </motion.p>
-
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.7, delay: 0.4 }}
-            className="mt-8 flex flex-wrap items-center gap-4"
-          >
-            <Button href="#contact" variant="secondary">
-              Contact Me
-            </Button>
-          </motion.div>
         </div>
 
         <motion.div

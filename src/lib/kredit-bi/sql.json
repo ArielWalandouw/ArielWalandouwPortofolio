@@ -1,0 +1,17 @@
+{
+ "etl": "CREATE TABLE credit_data (\n  id INT PRIMARY KEY AUTO_INCREMENT,\n  serious_dlq_2yrs TINYINT,\n  revolving_utilization DECIMAL(10,4),\n  age INT,\n  num_time_30_59_past_due INT,\n  debt_ratio DECIMAL(12,6),\n  monthly_income DECIMAL(12,2),\n  num_open_credit_lines INT,\n  num_times_90_days_late INT,\n  num_real_estate_loans INT,\n  num_time_60_89_past_due INT,\n  num_dependents INT\n);\n\nLOAD DATA LOCAL INFILE 'cs-training.csv'\nINTO TABLE credit_data\nFIELDS TERMINATED BY ','\nIGNORE 1 ROWS;",
+ "queries": [
+  {
+   "judul": "Default rate per kelompok umur",
+   "sql": "SELECT\n  CASE\n    WHEN age BETWEEN 18 AND 25 THEN '18-25'\n    WHEN age BETWEEN 26 AND 35 THEN '26-35'\n    WHEN age BETWEEN 36 AND 45 THEN '36-45'\n    WHEN age BETWEEN 46 AND 55 THEN '46-55'\n    WHEN age BETWEEN 56 AND 65 THEN '56-65'\n    ELSE '66+'\n  END AS group_umur,\n  COUNT(*) AS total,\n  ROUND(AVG(serious_dlq_2yrs) * 100, 2) AS default_rate_pct\nFROM credit_data\nGROUP BY group_umur\nORDER BY default_rate_pct DESC;"
+  },
+  {
+   "judul": "Default rate per rentang pendapatan",
+   "sql": "SELECT\n  CASE\n    WHEN monthly_income < 2000 THEN '< 2rb'\n    WHEN monthly_income < 4000 THEN '2-4rb'\n    WHEN monthly_income < 6000 THEN '4-6rb'\n    WHEN monthly_income < 8000 THEN '6-8rb'\n    WHEN monthly_income < 12000 THEN '8-12rb'\n    ELSE '> 12rb'\n  END AS grup_pendapatan,\n  COUNT(*) AS total,\n  ROUND(AVG(serious_dlq_2yrs) * 100, 2) AS default_rate_pct\nFROM credit_data\nGROUP BY grup_pendapatan\nORDER BY default_rate_pct DESC;"
+  },
+  {
+   "judul": "Nasabah berisiko tinggi (riwayat telat ≥90 hari)",
+   "sql": "SELECT age, monthly_income, num_times_90_days_late,\n       serious_dlq_2yrs\nFROM credit_data\nWHERE num_times_90_days_late >= 1\n  AND serious_dlq_2yrs = 1\nORDER BY num_times_90_days_late DESC\nLIMIT 10;"
+  }
+ ]
+}

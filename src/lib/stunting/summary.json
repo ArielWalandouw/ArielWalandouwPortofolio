@@ -1,0 +1,18 @@
+{
+ "total": 120999,
+ "kelas": 4,
+ "laki": 59997,
+ "perempuan": 61002,
+ "umurMin": 0,
+ "umurMax": 60,
+ "tinggiMin": 40.0,
+ "tinggiMax": 128.0,
+ "sumber": "Dataset 120.999 balita (Kaggle) — divalidasi dengan Permenkes No. 2 Tahun 2020",
+ "tahun": "2025",
+ "distribusiGizi": {
+  "severely stunted": 19869,
+  "stunted": 13815,
+  "normal": 67755,
+  "tinggi": 19560
+ }
+}

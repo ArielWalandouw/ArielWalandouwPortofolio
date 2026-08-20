@@ -56,8 +56,9 @@ export function Certifications() {
                 </div>
               </>
             );
+            const itemKey = `${cert.title}-${cert.issuer}-${cert.year}`;
             return (
-              <StaggerItem key={cert.title}>
+              <StaggerItem key={itemKey}>
                 {cert.credential ? (
                   <a
                     href={cert.credential}

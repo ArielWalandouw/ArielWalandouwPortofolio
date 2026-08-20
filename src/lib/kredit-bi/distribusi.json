@@ -1,0 +1,191 @@
+{
+ "umur": [
+  {
+   "label": "18–25",
+   "total": 3028,
+   "defaultRate": 11.16
+  },
+  {
+   "label": "26–35",
+   "total": 18458,
+   "defaultRate": 11.12
+  },
+  {
+   "label": "36–45",
+   "total": 29819,
+   "defaultRate": 8.81
+  },
+  {
+   "label": "46–55",
+   "total": 36690,
+   "defaultRate": 7.59
+  },
+  {
+   "label": "56–65",
+   "total": 33406,
+   "defaultRate": 4.58
+  },
+  {
+   "label": "66+",
+   "total": 28599,
+   "defaultRate": 2.41
+  }
+ ],
+ "revolving": [
+  {
+   "label": "0–10%",
+   "total": 64404,
+   "defaultRate": 1.81
+  },
+  {
+   "label": "10–30%",
+   "total": 28478,
+   "defaultRate": 3.14
+  },
+  {
+   "label": "30–60%",
+   "total": 21887,
+   "defaultRate": 6.68
+  },
+  {
+   "label": "60–100%",
+   "total": 35231,
+   "defaultRate": 18.46
+  }
+ ],
+ "pendapatan": [
+  {
+   "label": "< $2rb",
+   "total": 12003,
+   "defaultRate": 8.45
+  },
+  {
+   "label": "$2–4rb",
+   "total": 28395,
+   "defaultRate": 9.2
+  },
+  {
+   "label": "$4–6rb",
+   "total": 58407,
+   "defaultRate": 6.46
+  },
+  {
+   "label": "$6–8rb",
+   "total": 19744,
+   "defaultRate": 5.94
+  },
+  {
+   "label": "$8–12rb",
+   "total": 20709,
+   "defaultRate": 4.65
+  },
+  {
+   "label": ">$12rb",
+   "total": 10742,
+   "defaultRate": 4.55
+  }
+ ],
+ "tanggungan": [
+  {
+   "label": "0",
+   "total": 90826,
+   "defaultRate": 5.81
+  },
+  {
+   "label": "1",
+   "total": 26316,
+   "defaultRate": 7.35
+  },
+  {
+   "label": "2",
+   "total": 19522,
+   "defaultRate": 8.11
+  },
+  {
+   "label": "3",
+   "total": 9483,
+   "defaultRate": 8.83
+  },
+  {
+   "label": "4",
+   "total": 2862,
+   "defaultRate": 10.38
+  },
+  {
+   "label": "5+",
+   "total": 991,
+   "defaultRate": 9.99
+  }
+ ],
+ "pastDue30": [
+  {
+   "label": "0x",
+   "total": 126018,
+   "defaultRate": 4.0
+  },
+  {
+   "label": "1x",
+   "total": 16033,
+   "defaultRate": 15.03
+  },
+  {
+   "label": "2x",
+   "total": 4598,
+   "defaultRate": 26.51
+  },
+  {
+   "label": "3x+",
+   "total": 3351,
+   "defaultRate": 40.5
+  }
+ ],
+ "pastDue90": [
+  {
+   "label": "0x",
+   "total": 141662,
+   "defaultRate": 4.63
+  },
+  {
+   "label": "1x",
+   "total": 5243,
+   "defaultRate": 33.66
+  },
+  {
+   "label": "2x",
+   "total": 1555,
+   "defaultRate": 49.9
+  },
+  {
+   "label": "3x+",
+   "total": 1540,
+   "defaultRate": 60.45
+  }
+ ],
+ "debtRatio": [
+  {
+   "label": "<0.2",
+   "total": 42289,
+   "defaultRate": 6.11
+  },
+  {
+   "label": "0.2–0.4",
+   "total": 38284,
+   "defaultRate": 5.63
+  },
+  {
+   "label": "0.4–0.6",
+   "total": 21522,
+   "defaultRate": 7.69
+  },
+  {
+   "label": "0.6–0.8",
+   "total": 8824,
+   "defaultRate": 10.12
+  },
+  {
+   "label": ">0.8",
+   "total": 39081,
+   "defaultRate": 7.0
+  }
+ ]
+}

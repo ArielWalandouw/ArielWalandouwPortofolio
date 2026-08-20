@@ -1,0 +1,12 @@
+{
+ "totalTrx": 40000,
+ "totalRevenue": 29544166.36,
+ "totalQty": 120112,
+ "avgOrder": 738.6,
+ "uniqueCustomer": 3000,
+ "jumlahProduk": 60,
+ "jumlahCustomer": 3000,
+ "periode": "Jan 2024 — Des 2025",
+ "sumber": "Data transaksi sintetis (demo BI) — skema bintang fact_sales",
+ "metode": "Data dibangkitkan dengan generator Python (numpy) meniru pola ritel: tren musiman, diskon kuantitas, segmen pelanggan."
+}

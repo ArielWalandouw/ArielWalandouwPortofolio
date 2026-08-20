@@ -1,0 +1,10 @@
+{
+ "total": 150000,
+ "kelas": 2,
+ "baik": 139974,
+ "buruk": 10026,
+ "defaultRate": 6.68,
+ "sumber": "Kaggle — Give Me Some Credit (FICO). Data kredit anonim 150.000 nasabah",
+ "tahun": "2025",
+ "metode": "ETL CSV → MySQL → analisis BI: pembersihan, imputasi median, klasterisasi umur/pendapatan, lalu agregasi SQL-style untuk dashboard."
+}

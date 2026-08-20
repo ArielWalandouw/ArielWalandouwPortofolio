@@ -1,0 +1,160 @@
+{
+ "tables": [
+  {
+   "nama": "fact_sales",
+   "tipe": "fact",
+   "kolom": [
+    {
+     "nama": "sales_id",
+     "tipe": "INT PK"
+    },
+    {
+     "nama": "tanggal",
+     "tipe": "DATE"
+    },
+    {
+     "nama": "customer_id",
+     "tipe": "INT FK"
+    },
+    {
+     "nama": "product_id",
+     "tipe": "INT FK"
+    },
+    {
+     "nama": "region_id",
+     "tipe": "INT FK"
+    },
+    {
+     "nama": "qty",
+     "tipe": "INT"
+    },
+    {
+     "nama": "subtotal",
+     "tipe": "DECIMAL(10,2)"
+    },
+    {
+     "nama": "diskon",
+     "tipe": "DECIMAL(10,2)"
+    },
+    {
+     "nama": "total",
+     "tipe": "DECIMAL(10,2)"
+    }
+   ]
+  },
+  {
+   "nama": "dim_customer",
+   "tipe": "dimension",
+   "kolom": [
+    {
+     "nama": "customer_id",
+     "tipe": "INT PK"
+    },
+    {
+     "nama": "nama",
+     "tipe": "VARCHAR(100)"
+    },
+    {
+     "nama": "kota",
+     "tipe": "VARCHAR(50)"
+    },
+    {
+     "nama": "usia",
+     "tipe": "INT"
+    },
+    {
+     "nama": "jenis_kelamin",
+     "tipe": "ENUM"
+    },
+    {
+     "nama": "segment",
+     "tipe": "VARCHAR(20)"
+    }
+   ]
+  },
+  {
+   "nama": "dim_product",
+   "tipe": "dimension",
+   "kolom": [
+    {
+     "nama": "product_id",
+     "tipe": "INT PK"
+    },
+    {
+     "nama": "nama",
+     "tipe": "VARCHAR(100)"
+    },
+    {
+     "nama": "kategori",
+     "tipe": "VARCHAR(50)"
+    },
+    {
+     "nama": "harga",
+     "tipe": "DECIMAL(10,2)"
+    }
+   ]
+  },
+  {
+   "nama": "dim_region",
+   "tipe": "dimension",
+   "kolom": [
+    {
+     "nama": "region_id",
+     "tipe": "INT PK"
+    },
+    {
+     "nama": "nama",
+     "tipe": "VARCHAR(50)"
+    }
+   ]
+  },
+  {
+   "nama": "dim_time",
+   "tipe": "dimension",
+   "kolom": [
+    {
+     "nama": "time_id",
+     "tipe": "INT PK"
+    },
+    {
+     "nama": "tanggal",
+     "tipe": "DATE"
+    },
+    {
+     "nama": "bulan",
+     "tipe": "VARCHAR(20)"
+    },
+    {
+     "nama": "kuartal",
+     "tipe": "INT"
+    },
+    {
+     "nama": "tahun",
+     "tipe": "INT"
+    }
+   ]
+  }
+ ],
+ "queries": [
+  {
+   "judul": "Revenue per Bulan",
+   "sql": "SELECT t.bulan, ROUND(SUM(f.total), 2) AS revenue,\n       COUNT(*) AS jumlah_transaksi\nFROM fact_sales f\nJOIN dim_time t ON f.time_id = t.time_id\nGROUP BY t.bulan\nORDER BY t.tanggal;"
+  },
+  {
+   "judul": "Penjualan per Kategori",
+   "sql": "SELECT p.kategori,\n       SUM(f.qty) AS qty,\n       ROUND(SUM(f.total), 2) AS revenue\nFROM fact_sales f\nJOIN dim_product p ON f.product_id = p.product_id\nGROUP BY p.kategori\nORDER BY revenue DESC;"
+  },
+  {
+   "judul": "Revenue per Region & Segmen",
+   "sql": "SELECT r.nama AS region, c.segment,\n       ROUND(SUM(f.total), 2) AS revenue,\n       COUNT(DISTINCT c.customer_id) AS pelanggan\nFROM fact_sales f\nJOIN dim_region r ON f.region_id = r.region_id\nJOIN dim_customer c ON f.customer_id = c.customer_id\nGROUP BY r.nama, c.segment\nORDER BY revenue DESC;"
+  },
+  {
+   "judul": "Top 10 Produk",
+   "sql": "SELECT p.nama, p.kategori, SUM(f.qty) AS qty,\n       ROUND(SUM(f.total), 2) AS revenue\nFROM fact_sales f\nJOIN dim_product p ON f.product_id = p.product_id\nGROUP BY p.nama, p.kategori\nORDER BY revenue DESC\nLIMIT 10;"
+  },
+  {
+   "judul": "Rata-rata Nilai Transaksi per Region",
+   "sql": "SELECT r.nama AS region,\n       ROUND(AVG(f.total), 2) AS avg_order\nFROM fact_sales f\nJOIN dim_region r ON f.region_id = r.region_id\nGROUP BY r.nama\nORDER BY avg_order DESC;"
+  }
+ ]
+}

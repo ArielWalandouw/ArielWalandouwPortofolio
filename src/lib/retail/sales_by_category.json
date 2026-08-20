@@ -1,0 +1,37 @@
+[
+ {
+  "kategori": "Elektronik",
+  "total": 6834051.96,
+  "trx": 7876,
+  "qty": 23656,
+  "pctRevenue": 23.13
+ },
+ {
+  "kategori": "Fashion",
+  "total": 6749461.46,
+  "trx": 8028,
+  "qty": 23964,
+  "pctRevenue": 22.85
+ },
+ {
+  "kategori": "Kesehatan & Kecantikan",
+  "total": 5794641.28,
+  "trx": 8023,
+  "qty": 24216,
+  "pctRevenue": 19.61
+ },
+ {
+  "kategori": "Makanan & Minuman",
+  "total": 5190213.5,
+  "trx": 8157,
+  "qty": 24435,
+  "pctRevenue": 17.57
+ },
+ {
+  "kategori": "Peralatan Rumah",
+  "total": 4975798.17,
+  "trx": 7916,
+  "qty": 23841,
+  "pctRevenue": 16.84
+ }
+]
