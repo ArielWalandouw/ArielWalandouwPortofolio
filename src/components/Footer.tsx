@@ -1,4 +1,4 @@
-import { GithubIcon, LinkedinIcon, MailIcon } from "@/components/SocialIcons";
+import { GithubIcon, LinkedinIcon, WhatsAppIcon } from "@/components/SocialIcons";
 import { navItems, profile, socials } from "@/data/content";
 
 export function Footer() {
@@ -29,7 +29,7 @@ export function Footer() {
           {[
             { href: socials.github, Icon: GithubIcon },
             { href: socials.linkedin, Icon: LinkedinIcon },
-            { href: `mailto:${socials.email}`, Icon: MailIcon },
+            { href: "https://wa.me/6282191601496", Icon: WhatsAppIcon },
           ].map((s, i) => (
             <a
               key={i}
