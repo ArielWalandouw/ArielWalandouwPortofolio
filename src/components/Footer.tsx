@@ -1,4 +1,5 @@
 import { GithubIcon, LinkedinIcon, WhatsAppIcon } from "@/components/SocialIcons";
+import { LogoTech } from "@/components/Logo";
 import { navItems, profile, socials } from "@/data/content";
 
 export function Footer() {
@@ -7,9 +8,7 @@ export function Footer() {
     <footer className="relative border-t border-white/5 py-12">
       <div className="mx-auto flex max-w-[1280px] flex-col items-center gap-8 px-6 md:px-10">
         <div className="font-heading flex items-center gap-2 text-lg font-bold text-white">
-          <span className="grid h-9 w-9 place-items-center rounded-xl bg-gradient-to-br from-primary to-secondary text-sm text-white">
-            {profile.name.split(" ").map((w) => w[0]).slice(0, 2).join("")}
-          </span>
+          <LogoTech className="h-9 w-9" />
           {profile.name}
         </div>
 

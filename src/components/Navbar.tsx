@@ -4,15 +4,7 @@ import { AnimatePresence, motion } from "framer-motion";
 import { Download, Menu, X } from "lucide-react";
 import { useEffect, useState } from "react";
 import { navItems, cvUrl, profile } from "@/data/content";
-
-function initials(name: string) {
-  return name
-    .split(" ")
-    .map((w) => w[0])
-    .slice(0, 2)
-    .join("")
-    .toUpperCase();
-}
+import { LogoTech } from "@/components/Logo";
 
 export function Navbar() {
   const [scrolled, setScrolled] = useState(false);
@@ -58,9 +50,7 @@ export function Navbar() {
           href="#home"
           className="font-heading flex items-center gap-3 text-lg font-bold tracking-tight"
         >
-          <span className="grid h-9 w-9 place-items-center rounded-xl bg-gradient-to-br from-primary to-secondary text-sm text-white shadow-[0_0_20px_rgba(37,99,235,0.6)]">
-            {initials(profile.name)}
-          </span>
+          <LogoTech className="h-9 w-9" />
           <span className="hidden sm:inline">
             {profile.name.split(" ")[0]}
             <span className="text-secondary">.</span>
